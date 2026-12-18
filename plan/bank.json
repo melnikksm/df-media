@@ -106,7 +106,7 @@
    "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/stickers/pin_stickers.jpg",
    "title": "Плюшевые наклейки для сторис и заметок",
    "text": "Милые зверята и надписи для сторис, заметок, планера и открыток.",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-stickers"
+   "url": "https://t.me/digitalform_shop_bot?start=pin-stickers_plush"
   },
   {
    "id": "pw2",
@@ -240,6 +240,22 @@
    "text": "Бесплатный адвент-календарь в Telegram: каждый день маленький сюрприз.",
    "url": "https://t.me/digitalform_shop_bot?start=pin-adv",
    "until": "2026-12-31"
+  },
+  {
+   "id": "ps1",
+   "board": "b1",
+   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/stickers/stickers_1.jpg",
+   "title": "Милые наклейки для цифрового планера — плюшевые зверята",
+   "text": "39 пушистых зверят с прозрачным фоном для GoodNotes и Notability. Наклейки для планера, заметок и дневника.",
+   "url": "https://t.me/digitalform_shop_bot?start=pin-stickers_plush"
+  },
+  {
+   "id": "ps2",
+   "board": "b3",
+   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/stickers/stickers_3.jpg",
+   "title": "Наклейки-надписи для планера: Важно, Сделано, Мой день",
+   "text": "16 нежных надписей для цифрового планера: Важно, Дедлайн, Отдых, Сделано, Я молодец и другие. GoodNotes, Notability.",
+   "url": "https://t.me/digitalform_shop_bot?start=pin-stickers_plush"
   }
  ],
  "tg": [
