@@ -62,6 +62,23 @@
  ],
  "pinterest": [
   {
+   "id": "p13",
+   "board": "b1",
+   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/gift/pin_g_santa.png",
+   "title": "Подарок для Тайного Санты",
+   "text": "Недорогой и полезный цифровой подарок для коллеги: планер, иконки, наклейки.",
+   "url": "https://t.me/digitalform_shop_bot?start=pin-gift",
+   "until": "2026-12-31"
+  },
+  {
+   "id": "p10",
+   "board": "b4",
+   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/stickers/pin_stickers.jpg",
+   "title": "Плюшевые наклейки для сторис и заметок",
+   "text": "Милые зверята и надписи для сторис, заметок, планера и открыток.",
+   "url": "https://t.me/digitalform_shop_bot?start=pin-stickers"
+  },
+  {
    "id": "p01",
    "board": "b5",
    "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_book.png",
@@ -134,14 +151,6 @@
    "url": "https://t.me/digitalform_shop_bot?start=pin-fin"
   },
   {
-   "id": "p10",
-   "board": "b4",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/stickers/pin_stickers.jpg",
-   "title": "Плюшевые наклейки для сторис и заметок",
-   "text": "Милые зверята и надписи для сторис, заметок, планера и открыток.",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-stickers"
-  },
-  {
    "id": "p11",
    "board": "b1",
    "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/gift/pin_g_sis.png",
@@ -156,15 +165,6 @@
    "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/gift/pin_g_mama.png",
    "title": "Что подарить маме на Новый год",
    "text": "Именной планер на 2027 год — подарок, который пригодится каждый день.",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-gift",
-   "until": "2026-12-31"
-  },
-  {
-   "id": "p13",
-   "board": "b1",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/gift/pin_g_santa.png",
-   "title": "Подарок для Тайного Санты",
-   "text": "Недорогой и полезный цифровой подарок для коллеги: планер, иконки, наклейки.",
    "url": "https://t.me/digitalform_shop_bot?start=pin-gift",
    "until": "2026-12-31"
   },
