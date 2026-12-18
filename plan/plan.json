@@ -1,0 +1,78 @@
+{
+ "2026-12-19": {
+  "note": "Суббота — выходной. Посты выйдут сами 🤍",
+  "manual": []
+ },
+ "2026-12-20": {
+  "manual": [
+   {
+    "id": "c20",
+    "title": "Ответить на комментарии мастеров в Threads",
+    "text": "Под постами «Как вы записываете клиентов?» и «Какое сообщение бесит больше всего?». Кому интересно — дать ссылку на демо: t.me/studia_lisa_demo_bot?start=threads. Самые яркие ответы сохранить для постов."
+   },
+   {
+    "id": "p20",
+    "title": "Переслать Claude ответы мастеров",
+    "text": "Скинь скрины лучших комментариев — сделаю из них посты на неделю."
+   }
+  ]
+ },
+ "2026-12-21": {
+  "manual": [
+   {
+    "id": "s21",
+    "title": "Сторис-опрос в Instagram",
+    "text": "Сторис 1 — опрос: «Мастера, как вы записываете клиентов?» Варианты: Директ / WhatsApp / Сервис / Тетрадка\nСторис 2 — итоги пятничного опроса: «Большинство записывает в директе — и это съедает часы. Завтра покажу, как это исправить 🤍»"
+   },
+   {
+    "id": "t21",
+    "title": "Пост в Telegram-канал",
+    "text": "Мастера, сколько раз за сегодня вы написали «окошек нет»? 🙈\n\nКаждая такая переписка — это клиентка, которую можно было записать на январь. Без вас. Пока вы работаете или спите.\n\nЗавтра расскажу про 5 мест, где мастер теряет клиентов — и как бот закрывает каждое.\n\nА пока можно потыкать демо: t.me/studia_lisa_demo_bot?start=tg"
+   },
+   {
+    "id": "v21",
+    "title": "ВК: найти 3–5 групп мастеров своего города",
+    "text": "Поиск ВК: «мастера маникюра Владивосток», «бьюти мастера Хабаровск», «наращивание ресниц [город]». Сохрани группы, где разрешены объявления."
+   }
+  ]
+ },
+ "2026-12-22": {
+  "manual": [
+   {
+    "id": "i22",
+    "title": "Карусель «5 мест» в Instagram (8 слайдов)",
+    "text": "5 мест, где мастер теряет клиентов — и даже не замечает 💅\n\nЛистай: в каждом слайде проблема и решение.\n\nДекабрь — самый загруженный месяц, а значит и потерь больше всего. Сохрани, чтобы не потерять, и перешли подруге-мастеру 🤍\n\nНапиши в комментариях БОТ — пришлю демо, как это выглядит у мастера изнутри",
+    "files": [
+     "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/car5/slide_1.png",
+     "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/car5/slide_2.png",
+     "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/car5/slide_3.png",
+     "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/car5/slide_4.png",
+     "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/car5/slide_5.png",
+     "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/car5/slide_6.png",
+     "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/car5/slide_7.png",
+     "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/car5/slide_8.png"
+    ]
+   },
+   {
+    "id": "b22",
+    "title": "Отвечать на «БОТ» в директ",
+    "text": "Привет! Спасибо, что написала 🤍\n\nВот демо — так бот выглядит для твоих клиенток: t.me/studia_lisa_demo_bot?start=ig\n\nПотыкай кнопки: запишись на любое окошко, посмотри прайс и работы. Напоминание придёт само.\n\nРасскажи, чем ты занимаешься и как сейчас записываешь клиентов? Подскажу, что из этого пригодится именно тебе."
+   },
+   {
+    "id": "t22",
+    "title": "Карусель в Telegram-канал",
+    "text": "5 мест, где мастер теряет клиентов — и как бот закрывает каждое 👇\n\nДемо бота: t.me/studia_lisa_demo_bot?start=tg",
+    "files": [
+     "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/car5/slide_1.png",
+     "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/car5/slide_2.png",
+     "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/car5/slide_3.png",
+     "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/car5/slide_4.png",
+     "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/car5/slide_5.png",
+     "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/car5/slide_6.png",
+     "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/car5/slide_7.png",
+     "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/car5/slide_8.png"
+    ]
+   }
+  ]
+ }
+}
