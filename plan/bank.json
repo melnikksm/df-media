@@ -2,6 +2,11 @@
  "_info": "Запас постов для автоподстраховки бота. Заполняет Claude. Порядок = очередь.",
  "threads": [
   {
+   "id": "t_winter",
+   "until": "2027-02-28",
+   "text": "Сделала зимнюю версию пушистых иконок ❄️\n\nТе же зверята, только в шарфиках и шапках, плюс зимние обои. Поставила себе — теперь каждый раз улыбаюсь, когда беру телефон 😅\n\nКому показать? Ссылка в профиле"
+  },
+  {
    "id": "t_poll1",
    "text": "Мастера, честно: сколько клиенток в месяц у вас не приходит без предупреждения? 🙈\n\n1 — ни одной, у меня все ответственные\n2 — одна-две, терпимо\n3 — постоянно, уже нервы не те\n\nПишите цифру 👇"
   },
@@ -78,6 +83,15 @@
  ],
  "pinterest": [
   {
+   "id": "pw1",
+   "board": "b4",
+   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_winter/pin_winter_1.png",
+   "until": "2027-02-28",
+   "url": "https://t.me/digitalform_shop_bot?start=pin-winter",
+   "title": "Зимние иконки для iPhone: Telegram, Instagram, WhatsApp",
+   "text": "Пушистые зверята в шарфиках и шапках вместо обычных иконок. 40 зимних иконок, обои и инструкция по установке."
+  },
+  {
    "id": "p13",
    "board": "b1",
    "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/gift/pin_g_santa.png",
@@ -93,6 +107,24 @@
    "title": "Плюшевые наклейки для сторис и заметок",
    "text": "Милые зверята и надписи для сторис, заметок, планера и открыток.",
    "url": "https://t.me/digitalform_shop_bot?start=pin-stickers"
+  },
+  {
+   "id": "pw2",
+   "board": "b4",
+   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_winter/pin_winter_2.png",
+   "until": "2027-02-28",
+   "url": "https://t.me/digitalform_shop_bot?start=pin-winter",
+   "title": "Новогодние иконки приложений iPhone — милые зверята",
+   "text": "Сообщения, телефон, почта, карты, часы и настройки в зимнем пушистом стиле. 40 иконок и зимние обои."
+  },
+  {
+   "id": "pw3",
+   "board": "b4",
+   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_winter/pin_winter_3.png",
+   "until": "2027-02-28",
+   "url": "https://t.me/digitalform_shop_bot?start=pin-winter",
+   "title": "Зимние эстетичные иконки: VK, TikTok, Threads, MAX",
+   "text": "Пушистые зимние иконки для соцсетей и банков. 40 штук, 3 обоя и инструкция."
   },
   {
    "id": "pi1",
@@ -212,6 +244,12 @@
  ],
  "tg": [
   {
+   "id": "tg_winter",
+   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_winter/pin_winter_1.png",
+   "until": "2027-02-28",
+   "text": "Новинка: зимние иконки для iPhone ❄️\n\nТе же 40 приложений, что в пушистом наборе, только зверята теперь в шарфиках, шапках и наушниках, а вокруг снежинки. В комплекте 3 зимних обоя и инструкция по установке.\n\nСамое то, чтобы телефон тоже встретил Новый год 🎄\n\n👉 t.me/digitalform_shop_bot?start=tg-winter"
+  },
+  {
    "id": "g01",
    "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_book.png",
    "text": "Мастера, сколько сообщений «а есть окошко?» вы получаете за день? 🙈\n\nЯ делаю Telegram-ботов, которые отвечают на них сами: показывают свободные окна, записывают клиентку и присылают вам уведомление.\n\nПройдите запись в демо-боте и посмотрите сами:\n👉 t.me/studia_lisa_demo_bot?start=tg\n\nХотите такого себе — пишите мне в сообщения канала 🤍"
@@ -244,6 +282,12 @@
   }
  ],
  "vk": [
+  {
+   "id": "vk_winter",
+   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_winter/pin_winter_1.png",
+   "until": "2027-02-28",
+   "text": "Новинка: зимние иконки для iPhone ❄️\n\nТе же 40 приложений, что в пушистом наборе, только зверята теперь в шарфиках, шапках и наушниках, а вокруг снежинки. В комплекте 3 зимних обоя и инструкция по установке.\n\nСамое то, чтобы телефон тоже встретил Новый год 🎄\n\n👉 t.me/digitalform_shop_bot?start=vk-winter"
+  },
   {
    "id": "k01",
    "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_pay.png",
