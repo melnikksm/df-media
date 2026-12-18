@@ -95,6 +95,30 @@
    "url": "https://t.me/digitalform_shop_bot?start=pin-stickers"
   },
   {
+   "id": "pi1",
+   "board": "b4",
+   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_icons/pin_icons_1.png",
+   "title": "Пушистые иконки для iPhone: Telegram, Instagram, WhatsApp",
+   "text": "Милые плюшевые зверята вместо стандартных иконок приложений. 40 иконок и инструкция по установке. Эстетичный рабочий стол iPhone.",
+   "url": "https://t.me/digitalform_shop_bot?start=pin-icons"
+  },
+  {
+   "id": "pi2",
+   "board": "b4",
+   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_icons/pin_icons_2.png",
+   "title": "Милые иконки приложений iPhone — плюшевые зверята",
+   "text": "Сообщения, телефон, почта, карты, часы и настройки в пушистом стиле. 40 иконок для оформления экрана iPhone.",
+   "url": "https://t.me/digitalform_shop_bot?start=pin-icons"
+  },
+  {
+   "id": "pi3",
+   "board": "b4",
+   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_icons/pin_icons_3.png",
+   "title": "Эстетичные иконки для iPhone: VK, TikTok, Threads, MAX",
+   "text": "Пушистые иконки для соцсетей и банков: VK, TikTok, Threads, Discord, CapCut, MAX, Ozon Банк. 40 штук и инструкция.",
+   "url": "https://t.me/digitalform_shop_bot?start=pin-icons"
+  },
+  {
    "id": "p01",
    "board": "b5",
    "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_book.png",
@@ -125,14 +149,6 @@
    "title": "Шаблон прайса для мастера",
    "text": "Красивый шаблон прайса для мастера маникюра, бровей и ресниц. Забери в демо-боте.",
    "url": "https://t.me/studia_lisa_demo_bot?start=pin-price"
-  },
-  {
-   "id": "p05",
-   "board": "b4",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_icons.png",
-   "title": "Пушистые иконки для iPhone",
-   "text": "40 милых зверят вместо стандартных иконок приложений. Инструкция по установке внутри.",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-icons"
   },
   {
    "id": "p06",
@@ -207,7 +223,7 @@
   },
   {
    "id": "g03",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_icons.png",
+   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_icons/pin_icons_1.png",
    "text": "Пушистые иконки для iPhone 🐾\n\n40 зверят вместо стандартных значков: лев, коала, ленивец, аксолотль и другие. Внутри инструкция по установке.\n\n👉 t.me/digitalform_shop_bot?start=tg"
   },
   {
@@ -235,7 +251,7 @@
   },
   {
    "id": "k02",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_icons.png",
+   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_icons/pin_icons_1.png",
    "text": "Пушистые иконки для iPhone 🐾\n\n40 зверят вместо скучных значков: лев, коала, ленивец, аксолотль и другие. Инструкция внутри.\n\n👉 t.me/digitalform_shop_bot?start=vk"
   },
   {
@@ -261,6 +277,7 @@
   }
  ],
  "_insights": [
-  "2026-12-18 Threads: лучший формат — опрос с вариантами 1/2/3 (ежедневник до февраля: 939 просмотров, 13 лайков, 9 комментариев, 1 подписка). Вопрос мамам в декрете: 266 просмотров, 9 комментариев. Делать больше опросов-цифр и коротких честных вопросов."
+  "2026-12-18 Threads: лучший формат — опрос с вариантами 1/2/3 (ежедневник до февраля: 939 просмотров, 13 лайков, 9 комментариев, 1 подписка). Вопрос мамам в декрете: 266 просмотров, 9 комментариев. Делать больше опросов-цифр и коротких честных вопросов.",
+  "2026-12-19 Ксения: иконки показывать сеткой на нейтральном фоне (personal/pins_icons), НЕ скриншотами её экрана."
  ]
 }
