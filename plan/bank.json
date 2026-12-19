@@ -7,6 +7,10 @@
    "text": "Сделала зимнюю версию пушистых иконок ❄️\n\nТе же зверята, только в шарфиках и шапках, плюс зимние обои. Поставила себе — теперь каждый раз улыбаюсь, когда беру телефон 😅\n\nКому показать? Ссылка в профиле"
   },
   {
+   "id": "t_bordo",
+   "text": "Сделала бордо-шоколадную версию пушистых иконок 🤎\n\nДля тех, у кого тёмная тема и хочется «дорого», а не пастельно. 40 зверят и обои в тон.\n\nКакие вам ближе: пастельные, зимние или бордо? 👇\n\nСсылка в профиле"
+  },
+  {
    "id": "t_poll1",
    "text": "Мастера, честно: сколько клиенток в месяц у вас не приходит без предупреждения? 🙈\n\n1 — ни одной, у меня все ответственные\n2 — одна-две, терпимо\n3 — постоянно, уже нервы не те\n\nПишите цифру 👇"
   },
@@ -109,6 +113,14 @@
    "url": "https://t.me/digitalform_shop_bot?start=pin-stickers_plush"
   },
   {
+   "id": "pb1",
+   "board": "b4",
+   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_bordo/pin_bordo_1.png",
+   "url": "https://t.me/digitalform_shop_bot?start=pin-icons_bordo",
+   "title": "Бордовые иконки для iPhone: Telegram, Instagram, WhatsApp",
+   "text": "Плюшевые зверята в бордо и шоколаде вместо обычных иконок. Эстетичный тёмный экран iPhone. 40 иконок, обои и инструкция."
+  },
+  {
    "id": "pw2",
    "board": "b4",
    "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_winter/pin_winter_2.png",
@@ -133,6 +145,22 @@
    "title": "Пушистые иконки для iPhone: Telegram, Instagram, WhatsApp",
    "text": "Милые плюшевые зверята вместо стандартных иконок приложений. 40 иконок и инструкция по установке. Эстетичный рабочий стол iPhone.",
    "url": "https://t.me/digitalform_shop_bot?start=pin-icons_fluffy"
+  },
+  {
+   "id": "pb2",
+   "board": "b4",
+   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_bordo/pin_bordo_2.png",
+   "url": "https://t.me/digitalform_shop_bot?start=pin-icons_bordo",
+   "title": "Шоколадные иконки приложений iPhone — уютная эстетика",
+   "text": "Сообщения, телефон, почта, карты, часы и настройки в бордово-шоколадном стиле. 40 иконок и обои в тон."
+  },
+  {
+   "id": "pb3",
+   "board": "b4",
+   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_bordo/pin_bordo_3.png",
+   "url": "https://t.me/digitalform_shop_bot?start=pin-icons_bordo",
+   "title": "Эстетичные бордовые иконки: VK, TikTok, Threads, MAX",
+   "text": "Тёплые плюшевые иконки для соцсетей и банков. Burgundy aesthetic, dark home screen. 40 штук и инструкция."
   },
   {
    "id": "pi2",
@@ -266,6 +294,11 @@
    "text": "Новинка: зимние иконки для iPhone ❄️\n\nТе же 40 приложений, что в пушистом наборе, только зверята теперь в шарфиках, шапках и наушниках, а вокруг снежинки. В комплекте 3 зимних обоя и инструкция по установке.\n\nСамое то, чтобы телефон тоже встретил Новый год 🎄\n\n👉 t.me/digitalform_shop_bot?start=tg-icons_winter"
   },
   {
+   "id": "tg_bordo",
+   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_bordo/pin_bordo_1.png",
+   "text": "Новинка для тех, кто любит тёмную тему iPhone 🤎\n\nБордо-шоколадные иконки: те же 40 приложений, только зверята в бордо, шоколаде и креме, с капелькой золота. В комплекте 2 обоя в тон и инструкция по установке.\n\n👉 t.me/digitalform_shop_bot?start=tg-icons_bordo"
+  },
+  {
    "id": "g01",
    "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_book.png",
    "text": "Мастера, сколько сообщений «а есть окошко?» вы получаете за день? 🙈\n\nЯ делаю Telegram-ботов, которые отвечают на них сами: показывают свободные окна, записывают клиентку и присылают вам уведомление.\n\nПройдите запись в демо-боте и посмотрите сами:\n👉 t.me/studia_lisa_demo_bot?start=tg\n\nХотите такого себе — пишите мне в сообщения канала 🤍"
@@ -303,6 +336,11 @@
    "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_winter/pin_winter_1.png",
    "until": "2027-02-28",
    "text": "Новинка: зимние иконки для iPhone ❄️\n\nТе же 40 приложений, что в пушистом наборе, только зверята теперь в шарфиках, шапках и наушниках, а вокруг снежинки. В комплекте 3 зимних обоя и инструкция по установке.\n\nСамое то, чтобы телефон тоже встретил Новый год 🎄\n\n👉 t.me/digitalform_shop_bot?start=vk-icons_winter"
+  },
+  {
+   "id": "vk_bordo",
+   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_bordo/pin_bordo_1.png",
+   "text": "Новинка для тех, кто любит тёмную тему iPhone 🤎\n\nБордо-шоколадные иконки: те же 40 приложений, только зверята в бордо, шоколаде и креме, с капелькой золота. В комплекте 2 обоя в тон и инструкция по установке.\n\n👉 t.me/digitalform_shop_bot?start=vk-icons_bordo"
   },
   {
    "id": "k01",
