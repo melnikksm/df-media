@@ -1,406 +1,389 @@
 {
- "_info": "Запас постов для автоподстраховки бота. Заполняет Claude. Порядок = очередь.",
- "threads": [
-  {
-   "id": "t_winter",
-   "until": "2027-02-28",
-   "text": "Сделала зимнюю версию пушистых иконок ❄️\n\nТе же зверята, только в шарфиках и шапках, плюс зимние обои. Поставила себе — теперь каждый раз улыбаюсь, когда беру телефон 😅\n\nКому показать? Ссылка в профиле"
-  },
-  {
-   "id": "t_bordo",
-   "text": "Сделала бордо-шоколадную версию пушистых иконок 🤎\n\nДля тех, у кого тёмная тема и хочется «дорого», а не пастельно. 40 зверят и обои в тон.\n\nКакие вам ближе: пастельные, зимние или бордо? 👇\n\nСсылка в профиле"
-  },
-  {
-   "id": "t_poll1",
-   "text": "Мастера, честно: сколько клиенток в месяц у вас не приходит без предупреждения? 🙈\n\n1 — ни одной, у меня все ответственные\n2 — одна-две, терпимо\n3 — постоянно, уже нервы не те\n\nПишите цифру 👇"
-  },
-  {
-   "id": "t_poll2",
-   "text": "Как вы отвечаете клиенткам, которые пишут в 23:40 «а есть окошко на завтра?» 😅\n\n1 — отвечаю сразу, я же на связи\n2 — утром, ночью я сплю\n3 — пока отвечу, она уже у другого мастера\n\nЦифру в комменты 👇"
-  },
-  {
-   "id": "t_poll3",
-   "text": "Где вы планируете 2027 год?\n\n1 — бумажный ежедневник\n2 — заметки в телефоне\n3 — в голове, и это провал 😅\n\nПишите цифру 👇"
-  },
-  {
-   "id": "t_poll4",
-   "text": "Мамы в декрете, честно: что вы делаете, когда ребёнок наконец уснул?\n\n1 — работаю\n2 — убираюсь\n3 — лежу и смотрю в потолок\n4 — листаю Threads (как сейчас 😅)\n\nЦифру 👇"
-  },
-  {
-   "id": "t01",
-   "text": "Мастера, честно: сколько времени в день уходит на переписку «а есть окошко на четверг?»\n\nЯ делаю ботов, которые отвечают на это сами: показывают свободные окна и записывают клиентку. Даже в два часа ночи."
-  },
-  {
-   "id": "t02",
-   "text": "Самое неприятное в работе мастера — не сложный клиент, а пустое окно. Клиентка записалась и не пришла.\n\nБот может за пару часов до визита сам спросить «всё в силе?». Если она молчит, он снимает запись и предлагает окно тем, кто ждал."
-  },
-  {
-   "id": "t03",
-   "text": "Мастера, как вы сейчас берёте предоплату?\n\nА) Пишу номер карты в директ\nБ) Не беру, надеюсь на совесть\nВ) Уже есть онлайн-запись\n\nПишите букву 👇"
-  },
-  {
-   "id": "t04",
-   "text": "Сделала демо-бота для мастера маникюра. Можно пройти запись как клиентка и посмотреть, что видит мастер.\n\nt.me/studia_lisa_demo_bot?start=threads"
-  },
-  {
-   "id": "t05",
-   "text": "Ищу 3 мастеров, которым сделаю бота для записи со скидкой в обмен на честный отзыв 🤍\n\nМаникюр, брови, ресницы, косметология — неважно. Пишите в директ «БОТ»."
-  },
-  {
-   "id": "t06",
-   "text": "Что подарить подруге на Новый год, если она «ничего не хочет»?\n\nЯ бы подарила именной планер на 2027 — он приходит файлом в Telegram за минуту, а выглядит как будто долго выбирала 🎁",
-   "until": "2026-12-31"
-  },
-  {
-   "id": "t07",
-   "text": "Пушистые иконки для iPhone — 40 зверят вместо скучных значков 🐾\n\nЛев вместо Snapchat, коала вместо Госуслуг, ленивец вместо Т-Банка. Внутри инструкция по установке.\n\nСсылка в профиле"
-  },
-  {
-   "id": "t08",
-   "text": "Мама в декрете. Работаю, пока он спит, и делаю ботов для мастеров.\n\nСпрашивайте что угодно про то, как это устроено 👇"
-  },
-  {
-   "id": "t09",
-   "text": "Сообщение, которое мастер пишет чаще всего: «Окошек нет, могу предложить…»\n\nА если бы клиентка сама видела свободные окна и сразу записывалась?"
-  },
-  {
-   "id": "t10",
-   "text": "Если вы мастер и боитесь, что клиентки «не разберутся с ботом» — это одна кнопка «Записаться». Дальше услуга, день, время. Всё.\n\nПроверьте сами: t.me/studia_lisa_demo_bot?start=threads"
-  },
-  {
-   "id": "t11",
-   "text": "Тайный Санта на работе, бюджет маленький, а дарить ерунду не хочется?\n\nЦифровой планер или пушистые иконки для iPhone — не пылятся на полке и пригодятся каждый день 🎄",
-   "until": "2026-12-31"
-  },
-  {
-   "id": "t12",
-   "text": "Новинка в моём магазине: плюшевые наклейки 🧸\n\n39 зверят и 16 надписей для сторис, заметок и открыток. Ссылка в профиле."
-  },
-  {
-   "id": "t13",
-   "text": "Мастера, что вас больше всего бесит в записи клиентов? Соберу ваши ответы и покажу, что из этого можно отдать боту 👇"
-  },
-  {
-   "id": "t14",
-   "text": "Бот для мастера — это не «сложно и дорого». Это помощник, который:\n— записывает\n— напоминает\n— берёт предоплату\n— и не устаёт отвечать в 23:40\n\nПишите «БОТ» в директ, расскажу, как это будет у вас."
-  },
-  {
-   "id": "t_guide_ai2",
-   "from": "2026-12-26",
-   "until": "2027-02-28",
-   "text": "Самый частый вопрос про нейрофото: почему лицо не похоже? 😅\nПочти всегда дело в двух вещах: селфи нечёткое и в промпте нет фразы, которая «держит» лицо.\nПро это и ещё 40+ рабочих промптов — в моём гайде: t.me/digitalform_shop_bot?start=th-guide_ai"
-  },
-  {
-   "id": "t15",
-   "text": "Мастера, честно: вы пишете клиенткам «пора на коррекцию» или ждёте, пока сами вспомнят? 🙈\n\n1 — пишу каждой вручную\n2 — жду\n3 — забываю, если честно\n\nПишите цифру 👇"
-  },
-  {
-   "id": "t20",
-   "text": "Собрала демо-бота для мастера: выбираешь услугу, день, время — и всё, ты записана 💅\n\nПройдите как клиентка и скажите честно: удобно или нет?\n\nt.me/studia_lisa_demo_bot?start=threads"
-  },
-  {
-   "id": "t28",
-   "text": "Кто уже начал вести планер на 2027? Покажите первую страницу 👀\n\nУ меня в планере первая — карта года: одна страница, на которой виден весь год сразу.",
-   "until": "2027-01-15"
-  }
- ],
- "pinterest": [
-  {
-   "id": "p13",
-   "board": "b1",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/gift/pin_g_santa.png",
-   "title": "Подарок для Тайного Санты",
-   "text": "Недорогой и полезный цифровой подарок для коллеги: планер, иконки, наклейки.",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-gift",
-   "until": "2026-12-31"
-  },
-  {
-   "id": "p10",
-   "board": "b4",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/stickers/pin_stickers.jpg",
-   "title": "Плюшевые наклейки для сторис и заметок",
-   "text": "Милые зверята и надписи для сторис, заметок, планера и открыток.",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-stickers_plush"
-  },
-  {
-   "id": "pb1",
-   "board": "b4",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_bordo/pin_bordo_1.png",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-icons_bordo",
-   "title": "Бордовые иконки для iPhone: Telegram, Instagram, WhatsApp",
-   "text": "Плюшевые зверята в бордо и шоколаде вместо обычных иконок. Эстетичный тёмный экран iPhone. 40 иконок, обои и инструкция."
-  },
-  {
-   "id": "pw2",
-   "board": "b4",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_winter/pin_winter_2.png",
-   "until": "2027-02-28",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-icons_winter",
-   "title": "Новогодние иконки приложений iPhone — милые зверята",
-   "text": "Сообщения, телефон, почта, карты, часы и настройки в зимнем пушистом стиле. 40 иконок и зимние обои."
-  },
-  {
-   "id": "pw3",
-   "board": "b4",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_winter/pin_winter_3.png",
-   "until": "2027-02-28",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-icons_winter",
-   "title": "Зимние эстетичные иконки: VK, TikTok, Threads, MAX",
-   "text": "Пушистые зимние иконки для соцсетей и банков. 40 штук, 3 обоя и инструкция."
-  },
-  {
-   "id": "pi1",
-   "board": "b4",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_icons/pin_icons_1.png",
-   "title": "Пушистые иконки для iPhone: Telegram, Instagram, WhatsApp",
-   "text": "Милые плюшевые зверята вместо стандартных иконок приложений. 40 иконок и инструкция по установке. Эстетичный рабочий стол iPhone.",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-icons_fluffy"
-  },
-  {
-   "id": "pb2",
-   "board": "b4",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_bordo/pin_bordo_2.png",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-icons_bordo",
-   "title": "Шоколадные иконки приложений iPhone — уютная эстетика",
-   "text": "Сообщения, телефон, почта, карты, часы и настройки в бордово-шоколадном стиле. 40 иконок и обои в тон."
-  },
-  {
-   "id": "pb3",
-   "board": "b4",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_bordo/pin_bordo_3.png",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-icons_bordo",
-   "title": "Эстетичные бордовые иконки: VK, TikTok, Threads, MAX",
-   "text": "Тёплые плюшевые иконки для соцсетей и банков. Burgundy aesthetic, dark home screen. 40 штук и инструкция."
-  },
-  {
-   "id": "pi2",
-   "board": "b4",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_icons/pin_icons_2.png",
-   "title": "Милые иконки приложений iPhone — плюшевые зверята",
-   "text": "Сообщения, телефон, почта, карты, часы и настройки в пушистом стиле. 40 иконок для оформления экрана iPhone.",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-icons_fluffy"
-  },
-  {
-   "id": "pi3",
-   "board": "b4",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_icons/pin_icons_3.png",
-   "title": "Эстетичные иконки для iPhone: VK, TikTok, Threads, MAX",
-   "text": "Пушистые иконки для соцсетей и банков: VK, TikTok, Threads, Discord, CapCut, MAX, Ozon Банк. 40 штук и инструкция.",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-icons_fluffy"
-  },
-  {
-   "id": "p01",
-   "board": "b5",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_book.png",
-   "title": "Клиентки записываются сами — бот для мастера",
-   "text": "Telegram-бот для записи клиентов: свободные окна, запись в любое время, уведомление мастеру. Пройди запись в демо-боте.",
-   "url": "https://t.me/studia_lisa_demo_bot?start=pin-book"
-  },
-  {
-   "id": "p02",
-   "board": "b5",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_remind.png",
-   "title": "Клиентка не пришла? Бот напомнит заранее",
-   "text": "Бот сам напоминает о визите, спрашивает «всё в силе?» и освобождает окно, если клиентка молчит.",
-   "url": "https://t.me/studia_lisa_demo_bot?start=pin-remind"
-  },
-  {
-   "id": "p03",
-   "board": "b5",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_pay.png",
-   "title": "Предоплата при записи без переписки",
-   "text": "Бот для мастера берёт предоплату сразу при записи. Меньше неявок, меньше сообщений.",
-   "url": "https://t.me/studia_lisa_demo_bot?start=pin-pay"
-  },
-  {
-   "id": "p04",
-   "board": "b5",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/pin_price.png",
-   "title": "Шаблон прайса для мастера",
-   "text": "Красивый шаблон прайса для мастера маникюра, бровей и ресниц. Забери в демо-боте.",
-   "url": "https://t.me/studia_lisa_demo_bot?start=pin-price"
-  },
-  {
-   "id": "p06",
-   "board": "b1",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_itogi.png",
-   "title": "Подведи итоги 2026 года",
-   "text": "Планер итогов года и целей на 2027: вопросы, трекеры, красивые страницы.",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-itogi"
-  },
-  {
-   "id": "p07",
-   "board": "b2",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_celi.png",
-   "title": "Цели на 2027 по сферам жизни",
-   "text": "Разложи цели по сферам: здоровье, деньги, отношения, развитие. Планер 2027.",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-celi"
-  },
-  {
-   "id": "p08",
-   "board": "b3",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_colors.png",
-   "title": "Год в цветах — трекер настроения",
-   "text": "Раскрась каждый день года и посмотри, каким он был. Трекер в планере 2027.",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-colors"
-  },
-  {
-   "id": "p09",
-   "board": "b3",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_fin.png",
-   "title": "Трекер финансов на 2027",
-   "text": "Простые страницы для бюджета, накоплений и трат. Планер 2027.",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-fin"
-  },
-  {
-   "id": "p11",
-   "board": "b1",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/gift/pin_g_sis.png",
-   "title": "Что подарить подруге на Новый год",
-   "text": "Цифровой подарок, который приходит за минуту: именной планер 2027, иконки, наклейки.",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-gift",
-   "until": "2026-12-31"
-  },
-  {
-   "id": "p12",
-   "board": "b1",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/gift/pin_g_mama.png",
-   "title": "Что подарить маме на Новый год",
-   "text": "Именной планер на 2027 год — подарок, который пригодится каждый день.",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-gift",
-   "until": "2026-12-31"
-  },
-  {
-   "id": "p14",
-   "board": "b1",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/gift/pin_g_adv.png",
-   "title": "Новогодний адвент-календарь",
-   "text": "Бесплатный адвент-календарь в Telegram: каждый день маленький сюрприз.",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-adv",
-   "until": "2026-12-31"
-  },
-  {
-   "id": "ps1",
-   "board": "b1",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/stickers/stickers_1.jpg",
-   "title": "Милые наклейки для цифрового планера — плюшевые зверята",
-   "text": "39 пушистых зверят с прозрачным фоном для GoodNotes и Notability. Наклейки для планера, заметок и дневника.",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-stickers_plush"
-  },
-  {
-   "id": "ps2",
-   "board": "b3",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/stickers/stickers_3.jpg",
-   "title": "Наклейки-надписи для планера: Важно, Сделано, Мой день",
-   "text": "16 нежных надписей для цифрового планера: Важно, Дедлайн, Отдых, Сделано, Я молодец и другие. GoodNotes, Notability.",
-   "url": "https://t.me/digitalform_shop_bot?start=pin-stickers_plush"
-  }
- ],
- "tg": [
-  {
-   "id": "tg_winter",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_winter/pin_winter_1.png",
-   "until": "2027-02-28",
-   "text": "Новинка: зимние иконки для iPhone ❄️\n\nТе же 40 приложений, что в пушистом наборе, только зверята теперь в шарфиках, шапках и наушниках, а вокруг снежинки. В комплекте 3 зимних обоя и инструкция по установке.\n\nСамое то, чтобы телефон тоже встретил Новый год 🎄\n\n👉 t.me/digitalform_shop_bot?start=tg-icons_winter"
-  },
-  {
-   "id": "tg_bordo",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_bordo/pin_bordo_1.png",
-   "text": "Новинка для тех, кто любит тёмную тему iPhone 🤎\n\nБордо-шоколадные иконки: те же 40 приложений, только зверята в бордо, шоколаде и креме, с капелькой золота. В комплекте 2 обоя в тон и инструкция по установке.\n\n👉 t.me/digitalform_shop_bot?start=tg-icons_bordo"
-  },
-  {
-   "id": "g01",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_book.png",
-   "text": "Мастера, сколько сообщений «а есть окошко?» вы получаете за день? 🙈\n\nЯ делаю Telegram-ботов, которые отвечают на них сами: показывают свободные окна, записывают клиентку и присылают вам уведомление.\n\nПройдите запись в демо-боте и посмотрите сами:\n👉 t.me/studia_lisa_demo_bot?start=tg\n\nХотите такого себе — пишите мне в сообщения канала 🤍"
-  },
-  {
-   "id": "g02",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_pay.png",
-   "text": "Предоплата без неловких «переведите, пожалуйста» 💳\n\nБот берёт её сразу при записи. Так меньше риска, что окно останется пустым, и не нужно никому напоминать.\n\nКак это выглядит у клиентки:\n👉 t.me/studia_lisa_demo_bot?start=tg"
-  },
-  {
-   "id": "g03",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_icons/pin_icons_1.png",
-   "text": "Пушистые иконки для iPhone 🐾\n\n40 зверят вместо стандартных значков: лев, коала, ленивец, аксолотль и другие. Внутри инструкция по установке.\n\n👉 t.me/digitalform_shop_bot?start=tg"
-  },
-  {
-   "id": "g04",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_itogi.png",
-   "text": "Конец года — лучшее время спокойно подвести итоги и наметить планы 🤍\n\nВ планере 2027 есть страницы итогов года, цели по сферам и трекеры на каждый месяц.\n\n👉 t.me/digitalform_shop_bot?start=tg"
-  },
-  {
-   "id": "g05",
-   "img": null,
-   "text": "Мастера, вопрос к вам 👇\n\nЧто отнимает больше всего времени: переписка с клиентками, напоминания о записи или неявки?\n\nНапишите в комментариях, из ваших ответов сделаю разбор, что из этого можно отдать боту."
-  },
-  {
-   "id": "g06",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/gift/pin_g_mama.png",
-   "text": "Подарок маме, подруге или коллеге, который успеет даже 31 декабря 🎁\n\nИменной планер на 2027, пушистые иконки или плюшевые наклейки — всё приходит сразу в Telegram.\n\n👉 t.me/digitalform_shop_bot?start=tg",
-   "until": "2026-12-31"
-  },
-  {
-   "id": "tg_guide_ai",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/guide_ai/before_after.jpg",
-   "from": "2026-12-26",
-   "until": "2027-02-28",
-   "text": "Слева — моё обычное селфи с мокрыми волосами. Остальное нейросеть сделала по нему одному 📸\n\nОбложка журнала, новогоднее фото со вспышкой, портрет в свете из окна — без фотографа, студии и визажиста. Всё с телефона, пока сын спит.\n\nКак повторить по шагам — куда нажать, что вставить и что делать, если лицо «уплыло», — я расписала в «Тёплом гайде по нейросетям». Там же: как оживить фото и собрать свой мультик.\n\n👉 t.me/digitalform_shop_bot?start=tg-guide_ai"
-  }
- ],
- "vk": [
-  {
-   "id": "vk_winter",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_winter/pin_winter_1.png",
-   "until": "2027-02-28",
-   "text": "Новинка: зимние иконки для iPhone ❄️\n\nТе же 40 приложений, что в пушистом наборе, только зверята теперь в шарфиках, шапках и наушниках, а вокруг снежинки. В комплекте 3 зимних обоя и инструкция по установке.\n\nСамое то, чтобы телефон тоже встретил Новый год 🎄\n\n👉 t.me/digitalform_shop_bot?start=vk-icons_winter"
-  },
-  {
-   "id": "vk_bordo",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_bordo/pin_bordo_1.png",
-   "text": "Новинка для тех, кто любит тёмную тему iPhone 🤎\n\nБордо-шоколадные иконки: те же 40 приложений, только зверята в бордо, шоколаде и креме, с капелькой золота. В комплекте 2 обоя в тон и инструкция по установке.\n\n👉 t.me/digitalform_shop_bot?start=vk-icons_bordo"
-  },
-  {
-   "id": "k01",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_pay.png",
-   "text": "Предоплата при записи — без неловкой переписки 💳\n\nБот для мастера берёт её сразу, когда клиентка выбирает время. Вам не нужно писать реквизиты и напоминать.\n\nПосмотрите, как это выглядит у клиентки:\n👉 t.me/studia_lisa_demo_bot?start=vk"
-  },
-  {
-   "id": "k02",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_icons/pin_icons_1.png",
-   "text": "Пушистые иконки для iPhone 🐾\n\n40 зверят вместо скучных значков: лев, коала, ленивец, аксолотль и другие. Инструкция внутри.\n\n👉 t.me/digitalform_shop_bot?start=vk"
-  },
-  {
-   "id": "k03",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_itogi.png",
-   "text": "Подвести итоги 2026 и спокойно спланировать 2027 🤍\n\nВ планере есть страницы итогов, цели по сферам жизни и трекеры на каждый месяц.\n\n👉 t.me/digitalform_shop_bot?start=vk"
-  },
-  {
-   "id": "k04",
-   "img": null,
-   "text": "Мастера маникюра, бровей, ресниц, косметологи 🤍\n\nИщу 3 мастеров, которым сделаю Telegram-бота для записи со скидкой в обмен на честный отзыв.\n\nПишите в сообщения сообщества слово «БОТ», расскажу подробности."
-  },
-  {
-   "id": "k05",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/pin_price.png",
-   "text": "Мастера, держите бесплатный шаблон прайса 💅\n\nЗаберите его в демо-боте, там же можно пройти запись как клиентка:\n👉 t.me/studia_lisa_demo_bot?start=pin-price"
-  },
-  {
-   "id": "k06",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/gift/pin_g_santa.png",
-   "text": "Тайный Санта на работе, а дарить ерунду не хочется? 🎄\n\nЦифровой планер, иконки или наклейки не пылятся на полке и приходят сразу в Telegram.\n\n👉 t.me/digitalform_shop_bot?start=vk",
-   "until": "2026-12-31"
-  },
-  {
-   "id": "vk_guide_ai",
-   "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/guide_ai/before_after.jpg",
-   "from": "2026-12-26",
-   "until": "2027-02-28",
-   "text": "Слева — моё обычное селфи с мокрыми волосами. Остальное нейросеть сделала по нему одному 📸\n\nОбложка журнала, новогоднее фото со вспышкой, портрет в свете из окна — без фотографа, студии и визажиста. Всё с телефона, пока сын спит.\n\nКак повторить по шагам — куда нажать, что вставить и что делать, если лицо «уплыло», — я расписала в «Тёплом гайде по нейросетям». Там же: как оживить фото и собрать свой мультик.\n\n👉 t.me/digitalform_shop_bot?start=vk-guide_ai"
-  }
- ],
- "_insights": [
-  "2026-12-18 Threads: лучший формат — опрос с вариантами 1/2/3 (ежедневник до февраля: 939 просмотров, 13 лайков, 9 комментариев, 1 подписка). Вопрос мамам в декрете: 266 просмотров, 9 комментариев. Делать больше опросов-цифр и коротких честных вопросов.",
-  "2026-12-19 Ксения: иконки показывать сеткой на нейтральном фоне (personal/pins_icons), НЕ скриншотами её экрана.",
-  "ПРАВИЛО Ксении: в Pinterest товарные картинки (иконки, наклейки, обои) — ТОЛЬКО с водяным знаком «Тёплый пиксель» поверх каждой иконки/наклейки, мелко, не весь набор. Шаблон: personal/pins_icons и personal/pins_winter."
- ]
+  "_info": "Запас постов для автоподстраховки бота. Заполняет Claude. Порядок = очередь.",
+  "threads": [
+    {
+      "id": "t_winter",
+      "until": "2027-02-28",
+      "text": "Сделала зимнюю версию пушистых иконок ❄️\n\nТе же зверята, только в шарфиках и шапках, плюс зимние обои. Поставила себе — теперь каждый раз улыбаюсь, когда беру телефон 😅\n\nКому показать? Ссылка в профиле"
+    },
+    {
+      "id": "t_bordo",
+      "text": "Сделала бордо-шоколадную версию пушистых иконок 🤎\n\nДля тех, у кого тёмная тема и хочется «дорого», а не пастельно. 40 зверят и обои в тон.\n\nКакие вам ближе: пастельные, зимние или бордо? 👇\n\nСсылка в профиле"
+    },
+    {
+      "id": "t_poll1",
+      "text": "Мастера, честно: сколько клиенток в месяц у вас не приходит без предупреждения? 🙈\n\n1 — ни одной, у меня все ответственные\n2 — одна-две, терпимо\n3 — постоянно, уже нервы не те\n\nПишите цифру 👇"
+    },
+    {
+      "id": "t_poll2",
+      "text": "Как вы отвечаете клиенткам, которые пишут в 23:40 «а есть окошко на завтра?» 😅\n\n1 — отвечаю сразу, я же на связи\n2 — утром, ночью я сплю\n3 — пока отвечу, она уже у другого мастера\n\nЦифру в комменты 👇"
+    },
+    {
+      "id": "t_poll3",
+      "text": "Где вы планируете 2027 год?\n\n1 — бумажный ежедневник\n2 — заметки в телефоне\n3 — в голове, и это провал 😅\n\nПишите цифру 👇"
+    },
+    {
+      "id": "t_poll4",
+      "text": "Мамы в декрете, честно: что вы делаете, когда ребёнок наконец уснул?\n\n1 — работаю\n2 — убираюсь\n3 — лежу и смотрю в потолок\n4 — листаю Threads (как сейчас 😅)\n\nЦифру 👇"
+    },
+    {
+      "id": "t01",
+      "text": "Мастера, честно: сколько времени в день уходит на переписку «а есть окошко на четверг?»\n\nЯ делаю ботов, которые отвечают на это сами: показывают свободные окна и записывают клиентку. Даже в два часа ночи."
+    },
+    {
+      "id": "t02",
+      "text": "Самое неприятное в работе мастера — не сложный клиент, а пустое окно. Клиентка записалась и не пришла.\n\nБот может за пару часов до визита сам спросить «всё в силе?». Если она молчит, он снимает запись и предлагает окно тем, кто ждал."
+    },
+    {
+      "id": "t03",
+      "text": "Мастера, как вы сейчас берёте предоплату?\n\nА) Пишу номер карты в директ\nБ) Не беру, надеюсь на совесть\nВ) Уже есть онлайн-запись\n\nПишите букву 👇"
+    },
+    {
+      "id": "t04",
+      "text": "Сделала демо-бота для мастера маникюра. Можно пройти запись как клиентка и посмотреть, что видит мастер.\n\nt.me/studia_lisa_demo_bot?start=threads"
+    },
+    {
+      "id": "t05",
+      "text": "Ищу 3 мастеров, которым сделаю бота для записи со скидкой в обмен на честный отзыв 🤍\n\nМаникюр, брови, ресницы, косметология — неважно. Пишите в директ «БОТ»."
+    },
+    {
+      "id": "t06",
+      "text": "Что подарить подруге на Новый год, если она «ничего не хочет»?\n\nЯ бы подарила именной планер на 2027 — он приходит файлом в Telegram за минуту, а выглядит как будто долго выбирала 🎁",
+      "until": "2026-12-31"
+    },
+    {
+      "id": "t07",
+      "text": "Пушистые иконки для iPhone — 40 зверят вместо скучных значков 🐾\n\nЛев вместо Snapchat, коала вместо Госуслуг, ленивец вместо Т-Банка. Внутри инструкция по установке.\n\nСсылка в профиле"
+    },
+    {
+      "id": "t08",
+      "text": "Мама в декрете. Работаю, пока он спит, и делаю ботов для мастеров.\n\nСпрашивайте что угодно про то, как это устроено 👇"
+    },
+    {
+      "id": "t09",
+      "text": "Сообщение, которое мастер пишет чаще всего: «Окошек нет, могу предложить…»\n\nА если бы клиентка сама видела свободные окна и сразу записывалась?"
+    },
+    {
+      "id": "t10",
+      "text": "Если вы мастер и боитесь, что клиентки «не разберутся с ботом» — это одна кнопка «Записаться». Дальше услуга, день, время. Всё.\n\nПроверьте сами: t.me/studia_lisa_demo_bot?start=threads"
+    },
+    {
+      "id": "t11",
+      "text": "Тайный Санта на работе, бюджет маленький, а дарить ерунду не хочется?\n\nЦифровой планер или пушистые иконки для iPhone — не пылятся на полке и пригодятся каждый день 🎄",
+      "until": "2026-12-31"
+    },
+    {
+      "id": "t12",
+      "text": "Новинка в моём магазине: плюшевые наклейки 🧸\n\n39 зверят и 16 надписей для сторис, заметок и открыток. Ссылка в профиле."
+    },
+    {
+      "id": "t13",
+      "text": "Мастера, что вас больше всего бесит в записи клиентов? Соберу ваши ответы и покажу, что из этого можно отдать боту 👇"
+    },
+    {
+      "id": "t14",
+      "text": "Бот для мастера — это не «сложно и дорого». Это помощник, который:\n— записывает\n— напоминает\n— берёт предоплату\n— и не устаёт отвечать в 23:40\n\nПишите «БОТ» в директ, расскажу, как это будет у вас."
+    },
+    {
+      "id": "t_guide_ai2",
+      "from": "2026-12-26",
+      "until": "2027-02-28",
+      "text": "Самый частый вопрос про нейрофото: почему лицо не похоже? 😅\nПочти всегда дело в двух вещах: селфи нечёткое и в промпте нет фразы, которая «держит» лицо.\nПро это и ещё 40+ рабочих промптов — в моём гайде: t.me/digitalform_shop_bot?start=th-guide_ai"
+    },
+    {
+      "id": "t15",
+      "text": "Мастера, честно: вы пишете клиенткам «пора на коррекцию» или ждёте, пока сами вспомнят? 🙈\n\n1 — пишу каждой вручную\n2 — жду\n3 — забываю, если честно\n\nПишите цифру 👇"
+    },
+    {
+      "id": "t20",
+      "text": "Собрала демо-бота для мастера: выбираешь услугу, день, время — и всё, ты записана 💅\n\nПройдите как клиентка и скажите честно: удобно или нет?\n\nt.me/studia_lisa_demo_bot?start=threads"
+    },
+    {
+      "id": "t28",
+      "text": "Кто уже начал вести планер на 2027? Покажите первую страницу 👀\n\nУ меня в планере первая — карта года: одна страница, на которой виден весь год сразу.",
+      "until": "2027-01-15"
+    }
+  ],
+  "pinterest": [
+    {
+      "id": "pb1",
+      "board": "b4",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_bordo/pin_bordo_1.png",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-icons_bordo",
+      "title": "Бордовые иконки для iPhone: Telegram, Instagram, WhatsApp",
+      "text": "Плюшевые зверята в бордо и шоколаде вместо обычных иконок. Эстетичный тёмный экран iPhone. 40 иконок, обои и инструкция."
+    },
+    {
+      "id": "pw2",
+      "board": "b4",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_winter/pin_winter_2.png",
+      "until": "2027-02-28",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-icons_winter",
+      "title": "Новогодние иконки приложений iPhone — милые зверята",
+      "text": "Сообщения, телефон, почта, карты, часы и настройки в зимнем пушистом стиле. 40 иконок и зимние обои."
+    },
+    {
+      "id": "pw3",
+      "board": "b4",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_winter/pin_winter_3.png",
+      "until": "2027-02-28",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-icons_winter",
+      "title": "Зимние эстетичные иконки: VK, TikTok, Threads, MAX",
+      "text": "Пушистые зимние иконки для соцсетей и банков. 40 штук, 3 обоя и инструкция."
+    },
+    {
+      "id": "pi1",
+      "board": "b4",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_icons/pin_icons_1.png",
+      "title": "Пушистые иконки для iPhone: Telegram, Instagram, WhatsApp",
+      "text": "Милые плюшевые зверята вместо стандартных иконок приложений. 40 иконок и инструкция по установке. Эстетичный рабочий стол iPhone.",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-icons_fluffy"
+    },
+    {
+      "id": "pb2",
+      "board": "b4",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_bordo/pin_bordo_2.png",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-icons_bordo",
+      "title": "Шоколадные иконки приложений iPhone — уютная эстетика",
+      "text": "Сообщения, телефон, почта, карты, часы и настройки в бордово-шоколадном стиле. 40 иконок и обои в тон."
+    },
+    {
+      "id": "pb3",
+      "board": "b4",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_bordo/pin_bordo_3.png",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-icons_bordo",
+      "title": "Эстетичные бордовые иконки: VK, TikTok, Threads, MAX",
+      "text": "Тёплые плюшевые иконки для соцсетей и банков. Burgundy aesthetic, dark home screen. 40 штук и инструкция."
+    },
+    {
+      "id": "pi2",
+      "board": "b4",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_icons/pin_icons_2.png",
+      "title": "Милые иконки приложений iPhone — плюшевые зверята",
+      "text": "Сообщения, телефон, почта, карты, часы и настройки в пушистом стиле. 40 иконок для оформления экрана iPhone.",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-icons_fluffy"
+    },
+    {
+      "id": "pi3",
+      "board": "b4",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_icons/pin_icons_3.png",
+      "title": "Эстетичные иконки для iPhone: VK, TikTok, Threads, MAX",
+      "text": "Пушистые иконки для соцсетей и банков: VK, TikTok, Threads, Discord, CapCut, MAX, Ozon Банк. 40 штук и инструкция.",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-icons_fluffy"
+    },
+    {
+      "id": "p01",
+      "board": "b5",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_book.png",
+      "title": "Клиентки записываются сами — бот для мастера",
+      "text": "Telegram-бот для записи клиентов: свободные окна, запись в любое время, уведомление мастеру. Пройди запись в демо-боте.",
+      "url": "https://t.me/studia_lisa_demo_bot?start=pin-book"
+    },
+    {
+      "id": "p02",
+      "board": "b5",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_remind.png",
+      "title": "Клиентка не пришла? Бот напомнит заранее",
+      "text": "Бот сам напоминает о визите, спрашивает «всё в силе?» и освобождает окно, если клиентка молчит.",
+      "url": "https://t.me/studia_lisa_demo_bot?start=pin-remind"
+    },
+    {
+      "id": "p03",
+      "board": "b5",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_pay.png",
+      "title": "Предоплата при записи без переписки",
+      "text": "Бот для мастера берёт предоплату сразу при записи. Меньше неявок, меньше сообщений.",
+      "url": "https://t.me/studia_lisa_demo_bot?start=pin-pay"
+    },
+    {
+      "id": "p04",
+      "board": "b5",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/pin_price.png",
+      "title": "Шаблон прайса для мастера",
+      "text": "Красивый шаблон прайса для мастера маникюра, бровей и ресниц. Забери в демо-боте.",
+      "url": "https://t.me/studia_lisa_demo_bot?start=pin-price"
+    },
+    {
+      "id": "p06",
+      "board": "b1",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_itogi.png",
+      "title": "Подведи итоги 2026 года",
+      "text": "Планер итогов года и целей на 2027: вопросы, трекеры, красивые страницы.",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-itogi"
+    },
+    {
+      "id": "p07",
+      "board": "b2",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_celi.png",
+      "title": "Цели на 2027 по сферам жизни",
+      "text": "Разложи цели по сферам: здоровье, деньги, отношения, развитие. Планер 2027.",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-celi"
+    },
+    {
+      "id": "p08",
+      "board": "b3",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_colors.png",
+      "title": "Год в цветах — трекер настроения",
+      "text": "Раскрась каждый день года и посмотри, каким он был. Трекер в планере 2027.",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-colors"
+    },
+    {
+      "id": "p09",
+      "board": "b3",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_fin.png",
+      "title": "Трекер финансов на 2027",
+      "text": "Простые страницы для бюджета, накоплений и трат. Планер 2027.",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-fin"
+    },
+    {
+      "id": "p11",
+      "board": "b1",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/gift/pin_g_sis.png",
+      "title": "Что подарить подруге на Новый год",
+      "text": "Цифровой подарок, который приходит за минуту: именной планер 2027, иконки, наклейки.",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-gift",
+      "until": "2026-12-31"
+    },
+    {
+      "id": "p12",
+      "board": "b1",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/gift/pin_g_mama.png",
+      "title": "Что подарить маме на Новый год",
+      "text": "Именной планер на 2027 год — подарок, который пригодится каждый день.",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-gift",
+      "until": "2026-12-31"
+    },
+    {
+      "id": "p14",
+      "board": "b1",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/gift/pin_g_adv.png",
+      "title": "Новогодний адвент-календарь",
+      "text": "Бесплатный адвент-календарь в Telegram: каждый день маленький сюрприз.",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-adv",
+      "until": "2026-12-31"
+    },
+    {
+      "id": "ps1",
+      "board": "b1",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/stickers/stickers_1.jpg",
+      "title": "Милые наклейки для цифрового планера — плюшевые зверята",
+      "text": "39 пушистых зверят с прозрачным фоном для GoodNotes и Notability. Наклейки для планера, заметок и дневника.",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-stickers_plush"
+    },
+    {
+      "id": "ps2",
+      "board": "b3",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/stickers/stickers_3.jpg",
+      "title": "Наклейки-надписи для планера: Важно, Сделано, Мой день",
+      "text": "16 нежных надписей для цифрового планера: Важно, Дедлайн, Отдых, Сделано, Я молодец и другие. GoodNotes, Notability.",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-stickers_plush"
+    }
+  ],
+  "tg": [
+    {
+      "id": "tg_winter",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_winter/pin_winter_1.png",
+      "until": "2027-02-28",
+      "text": "Новинка: зимние иконки для iPhone ❄️\n\nТе же 40 приложений, что в пушистом наборе, только зверята теперь в шарфиках, шапках и наушниках, а вокруг снежинки. В комплекте 3 зимних обоя и инструкция по установке.\n\nСамое то, чтобы телефон тоже встретил Новый год 🎄\n\n👉 t.me/digitalform_shop_bot?start=tg-icons_winter"
+    },
+    {
+      "id": "tg_bordo",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_bordo/pin_bordo_1.png",
+      "text": "Новинка для тех, кто любит тёмную тему iPhone 🤎\n\nБордо-шоколадные иконки: те же 40 приложений, только зверята в бордо, шоколаде и креме, с капелькой золота. В комплекте 2 обоя в тон и инструкция по установке.\n\n👉 t.me/digitalform_shop_bot?start=tg-icons_bordo"
+    },
+    {
+      "id": "g01",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_book.png",
+      "text": "Мастера, сколько сообщений «а есть окошко?» вы получаете за день? 🙈\n\nЯ делаю Telegram-ботов, которые отвечают на них сами: показывают свободные окна, записывают клиентку и присылают вам уведомление.\n\nПройдите запись в демо-боте и посмотрите сами:\n👉 t.me/studia_lisa_demo_bot?start=tg\n\nХотите такого себе — пишите мне в сообщения канала 🤍"
+    },
+    {
+      "id": "g02",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_pay.png",
+      "text": "Предоплата без неловких «переведите, пожалуйста» 💳\n\nБот берёт её сразу при записи. Так меньше риска, что окно останется пустым, и не нужно никому напоминать.\n\nКак это выглядит у клиентки:\n👉 t.me/studia_lisa_demo_bot?start=tg"
+    },
+    {
+      "id": "g03",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_icons/pin_icons_1.png",
+      "text": "Пушистые иконки для iPhone 🐾\n\n40 зверят вместо стандартных значков: лев, коала, ленивец, аксолотль и другие. Внутри инструкция по установке.\n\n👉 t.me/digitalform_shop_bot?start=tg"
+    },
+    {
+      "id": "g04",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_itogi.png",
+      "text": "Конец года — лучшее время спокойно подвести итоги и наметить планы 🤍\n\nВ планере 2027 есть страницы итогов года, цели по сферам и трекеры на каждый месяц.\n\n👉 t.me/digitalform_shop_bot?start=tg"
+    },
+    {
+      "id": "g05",
+      "img": null,
+      "text": "Мастера, вопрос к вам 👇\n\nЧто отнимает больше всего времени: переписка с клиентками, напоминания о записи или неявки?\n\nНапишите в комментариях, из ваших ответов сделаю разбор, что из этого можно отдать боту."
+    },
+    {
+      "id": "g06",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/gift/pin_g_mama.png",
+      "text": "Подарок маме, подруге или коллеге, который успеет даже 31 декабря 🎁\n\nИменной планер на 2027, пушистые иконки или плюшевые наклейки — всё приходит сразу в Telegram.\n\n👉 t.me/digitalform_shop_bot?start=tg",
+      "until": "2026-12-31"
+    },
+    {
+      "id": "tg_guide_ai",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/guide_ai/before_after.jpg",
+      "from": "2026-12-26",
+      "until": "2027-02-28",
+      "text": "Слева — моё обычное селфи с мокрыми волосами. Остальное нейросеть сделала по нему одному 📸\n\nОбложка журнала, новогоднее фото со вспышкой, портрет в свете из окна — без фотографа, студии и визажиста. Всё с телефона, пока сын спит.\n\nКак повторить по шагам — куда нажать, что вставить и что делать, если лицо «уплыло», — я расписала в «Тёплом гайде по нейросетям». Там же: как оживить фото и собрать свой мультик.\n\n👉 t.me/digitalform_shop_bot?start=tg-guide_ai"
+    }
+  ],
+  "vk": [
+    {
+      "id": "vk_winter",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_winter/pin_winter_1.png",
+      "until": "2027-02-28",
+      "text": "Новинка: зимние иконки для iPhone ❄️\n\nТе же 40 приложений, что в пушистом наборе, только зверята теперь в шарфиках, шапках и наушниках, а вокруг снежинки. В комплекте 3 зимних обоя и инструкция по установке.\n\nСамое то, чтобы телефон тоже встретил Новый год 🎄\n\n👉 t.me/digitalform_shop_bot?start=vk-icons_winter"
+    },
+    {
+      "id": "vk_bordo",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_bordo/pin_bordo_1.png",
+      "text": "Новинка для тех, кто любит тёмную тему iPhone 🤎\n\nБордо-шоколадные иконки: те же 40 приложений, только зверята в бордо, шоколаде и креме, с капелькой золота. В комплекте 2 обоя в тон и инструкция по установке.\n\n👉 t.me/digitalform_shop_bot?start=vk-icons_bordo"
+    },
+    {
+      "id": "k01",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_pay.png",
+      "text": "Предоплата при записи — без неловкой переписки 💳\n\nБот для мастера берёт её сразу, когда клиентка выбирает время. Вам не нужно писать реквизиты и напоминать.\n\nПосмотрите, как это выглядит у клиентки:\n👉 t.me/studia_lisa_demo_bot?start=vk"
+    },
+    {
+      "id": "k02",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_icons/pin_icons_1.png",
+      "text": "Пушистые иконки для iPhone 🐾\n\n40 зверят вместо скучных значков: лев, коала, ленивец, аксолотль и другие. Инструкция внутри.\n\n👉 t.me/digitalform_shop_bot?start=vk"
+    },
+    {
+      "id": "k03",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_itogi.png",
+      "text": "Подвести итоги 2026 и спокойно спланировать 2027 🤍\n\nВ планере есть страницы итогов, цели по сферам жизни и трекеры на каждый месяц.\n\n👉 t.me/digitalform_shop_bot?start=vk"
+    },
+    {
+      "id": "k04",
+      "img": null,
+      "text": "Мастера маникюра, бровей, ресниц, косметологи 🤍\n\nИщу 3 мастеров, которым сделаю Telegram-бота для записи со скидкой в обмен на честный отзыв.\n\nПишите в сообщения сообщества слово «БОТ», расскажу подробности."
+    },
+    {
+      "id": "k05",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/masters/pin_price.png",
+      "text": "Мастера, держите бесплатный шаблон прайса 💅\n\nЗаберите его в демо-боте, там же можно пройти запись как клиентка:\n👉 t.me/studia_lisa_demo_bot?start=pin-price"
+    },
+    {
+      "id": "k06",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/gift/pin_g_santa.png",
+      "text": "Тайный Санта на работе, а дарить ерунду не хочется? 🎄\n\nЦифровой планер, иконки или наклейки не пылятся на полке и приходят сразу в Telegram.\n\n👉 t.me/digitalform_shop_bot?start=vk",
+      "until": "2026-12-31"
+    },
+    {
+      "id": "vk_guide_ai",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/guide_ai/before_after.jpg",
+      "from": "2026-12-26",
+      "until": "2027-02-28",
+      "text": "Слева — моё обычное селфи с мокрыми волосами. Остальное нейросеть сделала по нему одному 📸\n\nОбложка журнала, новогоднее фото со вспышкой, портрет в свете из окна — без фотографа, студии и визажиста. Всё с телефона, пока сын спит.\n\nКак повторить по шагам — куда нажать, что вставить и что делать, если лицо «уплыло», — я расписала в «Тёплом гайде по нейросетям». Там же: как оживить фото и собрать свой мультик.\n\n👉 t.me/digitalform_shop_bot?start=vk-guide_ai"
+    }
+  ],
+  "_insights": [
+    "2026-12-18 Threads: лучший формат — опрос с вариантами 1/2/3 (ежедневник до февраля: 939 просмотров, 13 лайков, 9 комментариев, 1 подписка). Вопрос мамам в декрете: 266 просмотров, 9 комментариев. Делать больше опросов-цифр и коротких честных вопросов.",
+    "2026-12-19 Ксения: иконки показывать сеткой на нейтральном фоне (personal/pins_icons), НЕ скриншотами её экрана.",
+    "ПРАВИЛО Ксении: в Pinterest товарные картинки (иконки, наклейки, обои) — ТОЛЬКО с водяным знаком «Тёплый пиксель» поверх каждой иконки/наклейки, мелко, не весь набор. Шаблон: personal/pins_icons и personal/pins_winter."
+  ]
 }
