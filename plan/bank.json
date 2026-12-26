@@ -52,6 +52,50 @@
   ],
   "pinterest": [
     {
+      "id": "pin_money",
+      "board": "b3",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/pin_in_money.jpg",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-planner_base",
+      "title": "Куда уходят деньги: страница финансов в планере 2027",
+      "text": "Доходы, расходы и обязательные платежи месяца на одной странице. План, факт и строка «Отложила». Такая страница есть на каждый месяц в цифровом планере 2027 для iPad.",
+      "from": "2026-12-29"
+    },
+    {
+      "id": "pbig_music",
+      "board": "b4",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/pin_big_music.jpg",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-icons_marmalade",
+      "title": "Лавандовая иконка для музыки на айфон",
+      "text": "Лавандовая мармеладка с нотой вместо обычной иконки музыки. В наборе 30 мармеладных иконок, 2 обоя в тон и инструкция.",
+      "from": "2026-12-29"
+    },
+    {
+      "id": "pin_mood",
+      "board": "b3",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/pin_in_mood.jpg",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-planner_base",
+      "title": "Год в цветах: трекер настроения на 2027",
+      "text": "Одна клетка в день цветом настроения, и в декабре видно весь год. Начать удобно с 1 января. Страница из цифрового планера 2027 для iPad.",
+      "from": "2026-12-30"
+    },
+    {
+      "id": "pbig_camera",
+      "board": "b4",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/pin_big_camera.jpg",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-icons_marmalade",
+      "title": "Апельсиновая иконка для камеры на айфон",
+      "text": "Апельсиновая мармеладка в сахаре вместо обычной иконки камеры. В наборе 30 мармеладных иконок, 2 обоя в тон и инструкция.",
+      "from": "2026-12-30"
+    },
+    {
+      "id": "pb1",
+      "board": "b4",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_bordo/pin_bordo_1.png",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-icons_bordo",
+      "title": "Бордовые иконки для iPhone: Telegram, Instagram, WhatsApp",
+      "text": "Плюшевые зверята в бордо и шоколаде вместо обычных иконок. Эстетичный тёмный экран iPhone. 40 иконок, обои и инструкция."
+    },
+    {
       "id": "pm_s3",
       "board": "b4",
       "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_marm/pin_s3.jpg",
@@ -66,14 +110,6 @@
       "url": "https://t.me/digitalform_shop_bot?start=pin-icons_marmalade",
       "title": "Мармеладный экран iPhone — эстетичные иконки",
       "text": "Сладкий экран телефона: 30 мармеладных иконок с сахарными кристаллами и обои в тон. Ставятся с телефона за пару минут по инструкции. иконки для айфона, иконки для айфона эстетика, эстетичный экран телефона"
-    },
-    {
-      "id": "pb1",
-      "board": "b4",
-      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_bordo/pin_bordo_1.png",
-      "url": "https://t.me/digitalform_shop_bot?start=pin-icons_bordo",
-      "title": "Бордовые иконки для iPhone: Telegram, Instagram, WhatsApp",
-      "text": "Плюшевые зверята в бордо и шоколаде вместо обычных иконок. Эстетичный тёмный экран iPhone. 40 иконок, обои и инструкция."
     },
     {
       "id": "pw2",
@@ -163,7 +199,8 @@
       "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_colors.png",
       "title": "Год в цветах — трекер настроения",
       "text": "Раскрась каждый день года и посмотри, каким он был. Трекер в планере 2027.",
-      "url": "https://t.me/digitalform_shop_bot?start=pin-colors"
+      "url": "https://t.me/digitalform_shop_bot?start=pin-colors",
+      "from": "2027-01-08"
     },
     {
       "id": "p09",
@@ -171,7 +208,8 @@
       "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_fin.png",
       "title": "Трекер финансов на 2027",
       "text": "Простые страницы для бюджета, накоплений и трат. Планер 2027.",
-      "url": "https://t.me/digitalform_shop_bot?start=pin-fin"
+      "url": "https://t.me/digitalform_shop_bot?start=pin-fin",
+      "from": "2027-01-08"
     },
     {
       "id": "ps1",
