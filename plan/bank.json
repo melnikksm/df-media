@@ -48,6 +48,15 @@
   ],
   "pinterest": [
     {
+      "id": "goal_wheel",
+      "board": "b2",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/goal_3wheel.jpg",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-planner_base",
+      "title": "Как я выбираю цели на 2027 по колесу баланса",
+      "text": "Закрашиваю 8 сфер от 0 до 10, и сразу видно, какая проседает. На каждую слабую сферу записываю один маленький шаг. Страница из цифрового планера 2027 для iPad. Сохрани, чтобы заполнить.",
+      "from": "2026-12-31"
+    },
+    {
       "id": "pin_money",
       "board": "b3",
       "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/pin_in_money.jpg",
@@ -63,7 +72,7 @@
       "url": "https://t.me/digitalform_shop_bot?start=pin-icons_marmalade",
       "title": "Лавандовая иконка для музыки на айфон",
       "text": "Лавандовая мармеладка с нотой вместо обычной иконки музыки. В наборе 30 мармеладных иконок, 2 обоя в тон и инструкция.",
-      "from": "2026-12-29"
+      "from": "2026-12-31"
     },
     {
       "id": "pin_mood",
@@ -90,7 +99,7 @@
       "url": "https://t.me/digitalform_shop_bot?start=pin-planner",
       "title": "Палитра 2027: фиолетовый и красный с кодами цветов",
       "text": "Трендовая палитра Pinterest на 2027: королевский фиолетовый, ежевика, спелая вишня, малиновый красный и сливочная сирень. Коды цветов для планера, обоев на телефон и декора. Сохрани, чтобы не потерять.",
-      "from": "2026-12-30"
+      "from": "2026-12-31"
     },
     {
       "id": "pal_moss",
@@ -99,7 +108,7 @@
       "url": "https://t.me/digitalform_shop_bot?start=pin-planner",
       "title": "Зелёная палитра 2027: мох и туманный зелёный с кодами цветов",
       "text": "Палитра по мотивам трендов Pinterest на 2027: тёмный лес, мох, болотная зелень, туманный зелёный и утренняя дымка. Коды цветов для планера, обоев на телефон и декора. Сохрани, чтобы не потерять.",
-      "from": "2026-12-31"
+      "from": "2027-01-01"
     },
     {
       "id": "pal_palazzo",
