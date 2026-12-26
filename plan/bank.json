@@ -84,6 +84,33 @@
       "from": "2026-12-30"
     },
     {
+      "id": "pal_royal",
+      "board": "b3",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins/palette_royalberry.png",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-planner",
+      "title": "Палитра 2027: фиолетовый и красный с кодами цветов",
+      "text": "Трендовая палитра Pinterest на 2027: королевский фиолетовый, ежевика, спелая вишня, малиновый красный и сливочная сирень. Коды цветов для планера, обоев на телефон и декора. Сохрани, чтобы не потерять.",
+      "from": "2026-12-30"
+    },
+    {
+      "id": "pal_moss",
+      "board": "b3",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins/palette_moss.png",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-planner",
+      "title": "Зелёная палитра 2027: мох и туманный зелёный с кодами цветов",
+      "text": "Палитра по мотивам трендов Pinterest на 2027: тёмный лес, мох, болотная зелень, туманный зелёный и утренняя дымка. Коды цветов для планера, обоев на телефон и декора. Сохрани, чтобы не потерять.",
+      "from": "2026-12-31"
+    },
+    {
+      "id": "pal_palazzo",
+      "board": "b3",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins/palette_palazzo.png",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-planner",
+      "title": "Яркая палитра 2027: сапфир, изумруд, рубин, янтарь",
+      "text": "Палитра по мотивам трендов Pinterest на 2027: драгоценные оттенки итальянского палаццо и венецианского стекла. Коды цветов для планера, обоев на телефон и декора. Сохрани, чтобы не потерять.",
+      "from": "2027-01-02"
+    },
+    {
       "id": "pb1",
       "board": "b4",
       "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_bordo/pin_bordo_1.png",
