@@ -48,15 +48,6 @@
   ],
   "pinterest": [
     {
-      "id": "goal_wheel",
-      "board": "b2",
-      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/goal_3wheel.jpg",
-      "url": "https://t.me/digitalform_shop_bot?start=pin-planner_base",
-      "title": "Как я выбираю цели на 2027 по колесу баланса",
-      "text": "Закрашиваю 8 сфер от 0 до 10, и сразу видно, какая проседает. На каждую слабую сферу записываю один маленький шаг. Страница из цифрового планера 2027 для iPad. Сохрани, чтобы заполнить.",
-      "from": "2026-12-31"
-    },
-    {
       "id": "pin_money",
       "board": "b3",
       "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/pin_in_money.jpg",
@@ -66,21 +57,21 @@
       "from": "2026-12-29"
     },
     {
-      "id": "pbig_music",
-      "board": "b4",
-      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/pin_big_music.jpg",
-      "url": "https://t.me/digitalform_shop_bot?start=pin-icons_marmalade",
-      "title": "Лавандовая иконка для музыки на айфон",
-      "text": "Лавандовая мармеладка с нотой вместо обычной иконки музыки. В наборе 30 мармеладных иконок, 2 обоя в тон и инструкция.",
-      "from": "2026-12-31"
+      "id": "ten_ideas16",
+      "board": "b2",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/ten_03_ideas16.jpg",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-planner_base",
+      "title": "Что вписать в цели на 2027: 16 идей",
+      "text": "По две идеи в каждую сферу: здоровье, внешность, отношения, семья, карьера, финансы, саморазвитие и отдых. Выбери свои и перепиши в планер. Сохрани, чтобы заполнить.",
+      "from": "2026-12-30"
     },
     {
-      "id": "pin_mood",
-      "board": "b3",
-      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/pin_in_mood.jpg",
+      "id": "ten_jan",
+      "board": "b1",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/ten_01_month.jpg",
       "url": "https://t.me/digitalform_shop_bot?start=pin-planner_base",
-      "title": "Год в цветах: трекер настроения на 2027",
-      "text": "Одна клетка в день цветом настроения, и в декабре видно весь год. Начать удобно с 1 января. Страница из цифрового планера 2027 для iPad.",
+      "title": "Январь 2027 на одной странице: страница месяца в планере",
+      "text": "Фокус месяца, цели, важные даты и календарь рядом, чтобы ничего не искать. Заполнена для примера. Такая страница есть на каждый месяц в цифровом планере 2027 для iPad.",
       "from": "2026-12-30"
     },
     {
@@ -93,6 +84,33 @@
       "from": "2026-12-30"
     },
     {
+      "id": "pin_mood",
+      "board": "b3",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/pin_in_mood.jpg",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-planner_base",
+      "title": "Год в цветах: трекер настроения на 2027",
+      "text": "Одна клетка в день цветом настроения, и в декабре видно весь год. Начать удобно с 1 января. Страница из цифрового планера 2027 для iPad.",
+      "from": "2026-12-30"
+    },
+    {
+      "id": "goal_wheel",
+      "board": "b2",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/goal_3wheel.jpg",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-planner_base",
+      "title": "Как я выбираю цели на 2027 по колесу баланса",
+      "text": "Закрашиваю 8 сфер от 0 до 10, и сразу видно, какая проседает. На каждую слабую сферу записываю один маленький шаг. Страница из цифрового планера 2027 для iPad. Сохрани, чтобы заполнить.",
+      "from": "2026-12-31"
+    },
+    {
+      "id": "pbig_music",
+      "board": "b4",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/pin_big_music.jpg",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-icons_marmalade",
+      "title": "Лавандовая иконка для музыки на айфон",
+      "text": "Лавандовая мармеладка с нотой вместо обычной иконки музыки. В наборе 30 мармеладных иконок, 2 обоя в тон и инструкция.",
+      "from": "2026-12-31"
+    },
+    {
       "id": "pal_royal",
       "board": "b3",
       "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins/palette_royalberry.png",
@@ -100,6 +118,30 @@
       "title": "Палитра 2027: фиолетовый и красный с кодами цветов",
       "text": "Трендовая палитра Pinterest на 2027: королевский фиолетовый, ежевика, спелая вишня, малиновый красный и сливочная сирень. Коды цветов для планера, обоев на телефон и декора. Сохрани, чтобы не потерять.",
       "from": "2026-12-31"
+    },
+    {
+      "id": "ten_map",
+      "board": "b2",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/ten_02_map.jpg",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-planner_personal",
+      "title": "Карта желаний на 2027, где на фото ты",
+      "text": "Дом, путешествия, любовь, карьера и мечта на одной странице. На картинке демо-пример, картинки для твоей карты делаю с помощью нейросети по твоим фото. Персональный планер 2027 для iPad."
+    },
+    {
+      "id": "ten_heart",
+      "board": "b4",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/ten_10_heart.jpg",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-icons_marmalade",
+      "title": "Лимонная иконка с сердечком для «Здоровья» на айфон",
+      "text": "Лимонная мармеладка в сахаре вместо обычной иконки «Здоровья». В наборе 30 мармеладных иконок, 2 обоя в тон и инструкция."
+    },
+    {
+      "id": "ten_inside",
+      "board": "b1",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/ten_05_inside.jpg",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-planner_base",
+      "title": "Что внутри цифрового планера: 6 страниц на 2027",
+      "text": "Цели, привычки, финансы, неделя, 27 желаний и месяц. Всего в планере 107 страниц с вкладками по месяцам, для iPad."
     },
     {
       "id": "pal_moss",
@@ -111,6 +153,14 @@
       "from": "2027-01-01"
     },
     {
+      "id": "ten_green",
+      "board": "b4",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/ten_06_green.jpg",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-icons_marmalade",
+      "title": "Зелёные мармеладные иконки для айфона",
+      "text": "Телефон, часы, браузер, банк, дом и поиск из зелёного мармелада. В наборе 30 иконок, 2 обоя в тон и инструкция."
+    },
+    {
       "id": "pal_palazzo",
       "board": "b3",
       "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins/palette_palazzo.png",
@@ -118,6 +168,14 @@
       "title": "Яркая палитра 2027: сапфир, изумруд, рубин, янтарь",
       "text": "Палитра по мотивам трендов Pinterest на 2027: драгоценные оттенки итальянского палаццо и венецианского стекла. Коды цветов для планера, обоев на телефон и декора. Сохрани, чтобы не потерять.",
       "from": "2027-01-02"
+    },
+    {
+      "id": "ten_pink",
+      "board": "b4",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/ten_07_pink.jpg",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-icons_marmalade",
+      "title": "Ягодный мармелад на экране айфона: розовые и красные иконки",
+      "text": "Сообщения, маркетплейс, подарки, фото, видео и карты в ягодных оттенках. В наборе 30 мармеладных иконок, 2 обоя в тон и инструкция."
     },
     {
       "id": "pb1",
