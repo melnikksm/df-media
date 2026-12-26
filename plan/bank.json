@@ -67,6 +67,14 @@
       "from": "2026-12-29"
     },
     {
+      "id": "ten_pr_window",
+      "board": "b6",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/ten_09_window.jpg",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-free_prompts",
+      "title": "Промпт для нейрофото у зимнего окна",
+      "text": "Снег за окном, тёплая лампа, книга и бордовое вязаное платье. Промпт целиком на картинке: загрузи своё фото в нейросеть и добавь этот текст. Ещё 10 промптов бесплатно по ссылке."
+    },
+    {
       "id": "ten_ideas16",
       "board": "b2",
       "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/ten_03_ideas16.jpg",
@@ -130,6 +138,14 @@
       "from": "2026-12-31"
     },
     {
+      "id": "ten_pr_cozy",
+      "board": "b6",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/ten_08_cozy.jpg",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-free_prompts",
+      "title": "Промпт для уютного селфи дома: нейрофото по своему фото",
+      "text": "Лавандовый кардиган, коса и кружка в руках. Промпт целиком на картинке: загрузи своё фото в нейросеть и добавь этот текст. Ещё 10 промптов бесплатно по ссылке."
+    },
+    {
       "id": "ten_map",
       "board": "b2",
       "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/ten_02_map.jpg",
@@ -161,6 +177,14 @@
       "title": "Зелёная палитра 2027: мох и туманный зелёный с кодами цветов",
       "text": "Палитра по мотивам трендов Pinterest на 2027: тёмный лес, мох, болотная зелень, туманный зелёный и утренняя дымка. Коды цветов для планера, обоев на телефон и декора. Сохрани, чтобы не потерять.",
       "from": "2027-01-01"
+    },
+    {
+      "id": "ten_pr_mag",
+      "board": "b6",
+      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/ten_04_mag.jpg",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-free_prompts",
+      "title": "Промпт для портрета как из журнала: нейрофотосессия",
+      "text": "Шоколадное пальто, шёлковый шарф и мягкий утренний свет. Промпт целиком на картинке: загрузи своё фото в нейросеть и добавь этот текст. Ещё 10 промптов бесплатно по ссылке."
     },
     {
       "id": "ten_green",
