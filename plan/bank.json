@@ -199,7 +199,7 @@
       "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_colors.png",
       "title": "Год в цветах — трекер настроения",
       "text": "Раскрась каждый день года и посмотри, каким он был. Трекер в планере 2027.",
-      "url": "https://t.me/digitalform_shop_bot?start=pin-colors",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-planner_base",
       "from": "2027-01-08"
     },
     {
@@ -208,7 +208,7 @@
       "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_fin.png",
       "title": "Трекер финансов на 2027",
       "text": "Простые страницы для бюджета, накоплений и трат. Планер 2027.",
-      "url": "https://t.me/digitalform_shop_bot?start=pin-fin",
+      "url": "https://t.me/digitalform_shop_bot?start=pin-planner_base",
       "from": "2027-01-08"
     },
     {
