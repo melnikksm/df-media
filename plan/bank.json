@@ -67,14 +67,6 @@
       "from": "2026-12-29"
     },
     {
-      "id": "ten_pr_window",
-      "board": "b6",
-      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/ten_09_window.jpg",
-      "url": "https://t.me/digitalform_shop_bot?start=pin-free_prompts",
-      "title": "Промпт для нейрофото у зимнего окна",
-      "text": "Снег за окном, тёплая лампа, книга и бордовое вязаное платье. Промпт целиком на картинке: загрузи своё фото в нейросеть и добавь этот текст. Ещё 10 промптов бесплатно по ссылке."
-    },
-    {
       "id": "ten_ideas16",
       "board": "b2",
       "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/ten_03_ideas16.jpg",
@@ -146,28 +138,12 @@
       "text": "Лавандовый кардиган, коса и кружка в руках. Промпт целиком на картинке: загрузи своё фото в нейросеть и добавь этот текст. Ещё 10 промптов бесплатно по ссылке."
     },
     {
-      "id": "ten_map",
-      "board": "b2",
-      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/ten_02_map.jpg",
-      "url": "https://t.me/digitalform_shop_bot?start=pin-planner_personal",
-      "title": "Карта желаний на 2027, где на фото ты",
-      "text": "Дом, путешествия, любовь, карьера и мечта на одной странице. На картинке демо-пример, картинки для твоей карты делаю с помощью нейросети по твоим фото. Персональный планер 2027 для iPad."
-    },
-    {
       "id": "ten_heart",
       "board": "b4",
       "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/ten_10_heart.jpg",
       "url": "https://t.me/digitalform_shop_bot?start=pin-icons_marmalade",
       "title": "Лимонная иконка с сердечком для «Здоровья» на айфон",
       "text": "Лимонная мармеладка в сахаре вместо обычной иконки «Здоровья». В наборе 30 мармеладных иконок, 2 обоя в тон и инструкция."
-    },
-    {
-      "id": "ten_inside",
-      "board": "b1",
-      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_inside/ten_05_inside.jpg",
-      "url": "https://t.me/digitalform_shop_bot?start=pin-planner_base",
-      "title": "Что внутри цифрового планера: 6 страниц на 2027",
-      "text": "Цели, привычки, финансы, неделя, 27 желаний и месяц. Всего в планере 107 страниц с вкладками по месяцам, для iPad."
     },
     {
       "id": "pal_moss",
@@ -236,15 +212,6 @@
       "text": "Сладкий экран телефона: 30 мармеладных иконок с сахарными кристаллами и обои в тон. Ставятся с телефона за пару минут по инструкции. иконки для айфона, иконки для айфона эстетика, эстетичный экран телефона"
     },
     {
-      "id": "pw2",
-      "board": "b4",
-      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_winter/pin_winter_2.png",
-      "until": "2026-12-31",
-      "url": "https://t.me/digitalform_shop_bot?start=pin-icons_winter",
-      "title": "Новогодние иконки приложений iPhone — милые зверята",
-      "text": "Сообщения, телефон, почта, карты, часы и настройки в зимнем пушистом стиле. 40 иконок и зимние обои."
-    },
-    {
       "id": "pw3",
       "board": "b4",
       "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins_winter/pin_winter_3.png",
@@ -292,39 +259,6 @@
       "title": "Эстетичные иконки для iPhone: VK, TikTok, Threads, MAX",
       "text": "Пушистые иконки для соцсетей и банков: VK, TikTok, Threads, Discord, CapCut, MAX, Ozon Банк. 40 штук и инструкция.",
       "url": "https://t.me/digitalform_shop_bot?start=pin-icons_fluffy"
-    },
-    {
-      "id": "p01",
-      "board": "b5",
-      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_book.png",
-      "title": "Клиентки записываются сами — бот для мастера",
-      "text": "Telegram-бот для записи клиентов: свободные окна, запись в любое время, уведомление мастеру. Пройди запись в демо-боте.",
-      "url": "https://t.me/studia_lisa_demo_bot?start=pin-book"
-    },
-    {
-      "id": "p02",
-      "board": "b5",
-      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_remind.png",
-      "title": "Клиентка не пришла? Бот напомнит заранее",
-      "text": "Бот сам напоминает о визите, спрашивает «всё в силе?» и освобождает окно, если клиентка молчит.",
-      "url": "https://t.me/studia_lisa_demo_bot?start=pin-remind"
-    },
-    {
-      "id": "p03",
-      "board": "b5",
-      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_m_pay.png",
-      "title": "Предоплата при записи без переписки",
-      "text": "Бот для мастера берёт предоплату сразу при записи. Меньше неявок, меньше сообщений.",
-      "url": "https://t.me/studia_lisa_demo_bot?start=pin-pay"
-    },
-    {
-      "id": "p08",
-      "board": "b3",
-      "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins2/pin_colors.png",
-      "title": "Год в цветах — трекер настроения",
-      "text": "Раскрась каждый день года и посмотри, каким он был. Трекер в планере 2027.",
-      "url": "https://t.me/digitalform_shop_bot?start=pin-planner_base",
-      "from": "2027-01-08"
     },
     {
       "id": "p09",

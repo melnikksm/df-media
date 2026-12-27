@@ -1,0 +1,189 @@
+{
+ "_info": "Картинки пинов, которые уже вышли или стоят в Buffer (sha256 файла). Проверка и запись: plan/pin_check.py. Автопины из Instagram и пины до 12.12.2026 сюда не попали.",
+ "images": {
+  "d18e9493ede745d6272e68cff6e77d2d5744c5d77689382e907d505cac9e0b28": {
+   "img": "personal/carousel_celi/slide_01.jpg",
+   "date": "2026-12-12"
+  },
+  "d0cc24e69a61459ed436f9f7fe3a7630fc9117a8d447ef51ec54f3d025fecbd7": {
+   "img": "personal/carousel_celi/slide_03.jpg",
+   "date": "2026-12-13"
+  },
+  "49ba08be3c6a6453fc311c6f03a16e41868a9c2351eb6565d32b8fd790dd36c4": {
+   "img": "personal/icons_fluffy/pin_wm.jpg",
+   "date": "2026-12-13"
+  },
+  "bfb9d651775c38549261ec30b78cd626490a5faba4f8939acfe5cf6008d1610f": {
+   "img": "personal/carousel_celi/slide_05.jpg",
+   "date": "2026-12-13"
+  },
+  "88168d8d25b21b4324dbcb089bf6097c2f02a7c003220be02c930734ce743fda": {
+   "img": "personal/planner_gallery/07_habits.jpg",
+   "date": "2026-12-14"
+  },
+  "d27cda1d63e7f22150e73d2f544f29ab3cbdcee6fd8796624ae8ef6c5e0afb9a": {
+   "img": "personal/pins/palette_winter.jpg",
+   "date": "2026-12-14"
+  },
+  "3efdc2b542dede74e86fe2ea5cbd465a659d3183cdd9962464882d41b0dccd1d": {
+   "img": "personal/planner_gallery/01_cover.jpg",
+   "date": "2026-12-15"
+  },
+  "7f386e9fd86ed382dcb491d7be13f2116ae54de1d40c55b25d2257c297488c6e": {
+   "img": "personal/icons_fluffy/homescreen.png",
+   "date": "2026-12-15"
+  },
+  "2441df75e3901a82a049ceaf431e46c77919b0f09c0e6283c39db939f720c994": {
+   "img": "personal/planner_gallery/05_map.jpg",
+   "date": "2026-12-16"
+  },
+  "a2efa3cd81517128cd531dc3cb1ac2334d86ba1c2233104076eab17cf73e1498": {
+   "img": "personal/pins2/pin_icons.png",
+   "date": "2026-12-18"
+  },
+  "9abe598ebfbfbdb41a8042583388b98b730cd6662cb447e8c7a5fb11be0b47da": {
+   "img": "personal/icons_fluffy/homescreen3.png",
+   "date": "2026-12-18"
+  },
+  "67288465c8f020220bb326f13804e268fba6abbda257a1bdbb1a773bfa86f5dc": {
+   "img": "personal/pins2/pin_m_book.png",
+   "date": "2026-12-18"
+  },
+  "60bc7d9b1c46d72fe21bf131b1b28bc5b287884546f14041a35520215f50ed59": {
+   "img": "personal/pins2/pin_itogi.png",
+   "date": "2026-12-19"
+  },
+  "c2127da2f073cd4e8b77feb2961e1fece883ad35fb21e074acc2ade6178c2a5f": {
+   "img": "personal/gift/pin_g_mama.png",
+   "date": "2026-12-19"
+  },
+  "c30a49d42e02864ce4e3d17d25fc08be50253cdcf4ca4dbb1ff12b72616f0eb6": {
+   "img": "personal/pins2/pin_m_remind.png",
+   "date": "2026-12-19"
+  },
+  "d776bbfff74ba4fc9ae42aa815aff983d9913c2f533ffddc45cb36f7f6a1b664": {
+   "img": "personal/gift/pin_g_sis.png",
+   "date": "2026-12-20"
+  },
+  "9ff8d85fea59ea85308ff68ac406d0a89aa0990bcf0b437d7079afd32bf79db7": {
+   "img": "personal/pins2/pin_colors.png",
+   "date": "2026-12-20"
+  },
+  "7ae23ba57d19a09273d520812f02e3f64edf9c9c44b42f19b498d25220152ce7": {
+   "img": "personal/masters/pin_price.png",
+   "date": "2026-12-20"
+  },
+  "09ae8e9c6a6261d92b3574f7275f027fa9d1c586c1baacbae476ae7563d68aab": {
+   "img": "personal/pins_marm/pin_m1.jpg",
+   "date": "2026-12-20"
+  },
+  "9f6fb5acb0166a50b39bd7bacbc68df2cac4d2fada43494283db9b24e61b046f": {
+   "img": "personal/pins_marm/pin_s0.jpg",
+   "date": "2026-12-20"
+  },
+  "f78ea45c53b44a3c1a3fbb45f86480941aedbd66c3755a73373404c0c8cfc455": {
+   "img": "personal/pins2/pin_m_pay.png",
+   "date": "2026-12-20"
+  },
+  "6183b50e85952ce4135f13c0803481bfbcdc67c5c0f65d9fe64c0bdcfaec1924": {
+   "img": "personal/gift/pin_g_adv.png",
+   "date": "2026-12-21"
+  },
+  "e04659794e50385c82a73654dfd0fbe1e8c36a397b6d969668b269b28e76704a": {
+   "img": "personal/pins_winter/pin_winter_1.png",
+   "date": "2026-12-21"
+  },
+  "be619894ee7b536ab96dbaae6bf3e99ff13c30abb805d5a2fa3c686727ca340d": {
+   "img": "personal/pins_ig/pin_1.jpg",
+   "date": "2026-12-21"
+  },
+  "2d6880e521b53fd4b9bf42dbf41bd0d31f760e12b229ad6c16a78c1b2b61ce4e": {
+   "img": "personal/pins_marm/pin_g1.jpg",
+   "date": "2026-12-21"
+  },
+  "13823962f22fa09ea8c74a6d7a743f3f96da58672cd3ccaa569aca87e2fb0135": {
+   "img": "personal/gift/pin_g_santa.png",
+   "date": "2026-12-22"
+  },
+  "b37d1ba30a447f6c4606b9cf91635844226c779f956d84df807ced7509722758": {
+   "img": "personal/pins_ig/pin_2.jpg",
+   "date": "2026-12-22"
+  },
+  "34111f0a74c50b1db973b329b0a548ad5c0fda2b6e569153fcbda5774e9cbe72": {
+   "img": "personal/gift/pin_g_5gifts.jpg",
+   "date": "2026-12-22"
+  },
+  "ed05dad04c64e033c515fcef81d71ce243bc3df10fc4f71ec4407f00c0e61c7e": {
+   "img": "personal/stickers/pin_stickers.jpg",
+   "date": "2026-12-22"
+  },
+  "39dba7f7dfa741527094f51400792816b6bcc4ba54b0a55b0a4cbc79f73b019d": {
+   "img": "personal/gift/pin_g_podruga.jpg",
+   "date": "2026-12-23"
+  },
+  "7f5c1e6cc2e747ef4cf5bfdc2f4fb3973730d279fad9932403b0a3f0b2e7fca5": {
+   "img": "personal/pins_ig/pin_3.jpg",
+   "date": "2026-12-23"
+  },
+  "876026a4c9b0e7d423c3c7fb764cef292252830fbe2ed2f8dad187107ac1d3d5": {
+   "img": "personal/pins_marm/pin_s4.jpg",
+   "date": "2026-12-23"
+  },
+  "de4cf1012df5ea0dfc38a9deba50296b877a372b0967bf2f1523131530c5f0f5": {
+   "img": "personal/gift/pin_g_sebe.jpg",
+   "date": "2026-12-25"
+  },
+  "75abdeb5cd63eed0ae40a194f0c1bc6d0e63d1e35232898f43a90dbe82de26de": {
+   "img": "personal/pins_marm/pin_s1.jpg",
+   "date": "2026-12-25"
+  },
+  "c0eb290d8f63e54c69af4f1babeeb385420b10f937ab87b9e03ea07817990afb": {
+   "img": "personal/pins2/pin_celi.png",
+   "date": "2026-12-26"
+  },
+  "276a519829d769aa997e6f29e1bff46f3518fc92128d341a16d5b2cd81f76eb6": {
+   "img": "personal/pins_marm/pin_s2.jpg",
+   "date": "2026-12-26"
+  },
+  "83fad33758487f82ba1c9d913af1d52fdfe2413524b4b8ef6192a75fc8612add": {
+   "img": "personal/pins_inside/pin_in_goals.jpg",
+   "date": "2026-12-28"
+  },
+  "7980da30622c7e66ea4c5e0f48a02375307ee044f841378a7b608bf74027499e": {
+   "img": "personal/pins_inside/pin_big_phone.jpg",
+   "date": "2026-12-28"
+  },
+  "0a6d425d1129d09813e59ad4b6835df4fccb95a1a93293c616c39d435d9a5d07": {
+   "img": "personal/pins_inside/pin_in_habits.jpg",
+   "date": "2026-12-28"
+  },
+  "67c7b86119375a8a77e48193b2f4c58fde2da8633766f6d0dedd36ea91f94f18": {
+   "img": "personal/pins_inside/pin_in_wishes.jpg",
+   "date": "2026-12-29"
+  },
+  "e63a93347d0976ab7be2c6280338f6b1ba356b230b17d4ec48067bfda414159f": {
+   "img": "personal/pins_inside/goal_1steps.jpg",
+   "date": "2026-12-29"
+  },
+  "4177b5178cbe1ccb60e2f745a0c49cffc0501851b19e1c60929954f4558ff471": {
+   "img": "personal/pins_inside/goal_2before.jpg",
+   "date": "2026-12-30"
+  },
+  "08935536544337636b72612a235a65650ae15a46daa222673a16a4d238ef6237": {
+   "img": "personal/pins_inside/ten_05_inside.jpg",
+   "date": "2026-12-27"
+  },
+  "e349c092aa5b3826a27551baee607660f2fa37a49bcc3fbdebbda16dc47edebf": {
+   "img": "personal/pins_inside/ten_09_window.jpg",
+   "date": "2026-12-27"
+  },
+  "762abdd19ca0369acce5c0b66a766ac7b6815368ee57c8a427664a2691fb9083": {
+   "img": "personal/pins_winter/pin_winter_2.png",
+   "date": "2026-12-27"
+  },
+  "5f3b35c015fddb4335711d72286aa534aaa29bbbc584a0f9dd119a655040e644": {
+   "img": "personal/pins_inside/ten_02_map.jpg",
+   "date": "2026-12-27"
+  }
+ }
+}
