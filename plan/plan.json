@@ -514,13 +514,18 @@
       },
       {
         "id": "ig01pl",
-        "title": "Instagram: рилс «Заполняю планер на январь» (выложи сама с музыкой)",
+        "title": "Instagram: рилс «Заполняю планер на январь» · напоминание Buffer",
         "time": "20:00",
-        "text": "Рилс 23 секунды, без звука: добавь спокойную музыку в Instagram. Обложка — cover.jpg.\n\nПодпись:\nЗаполняю планер на январь 🤍\n\nМой порядок:\n1. Цели месяца\n2. Важные даты в календаре\n3. Дела по неделям\n4. Обязательные платежи\n5. Трекер привычек: вода, сон, спорт, уход\n\nЭто цифровой планер 2027 для GoodNotes: 107 страниц, работает прямо в телефоне и на iPad.\n\nХочешь такой же? Напиши мне ПЛАНЕР в директ.\nСохрани, чтобы заполнить свой январь ✨\n\n#цифровойпланер #планер2027 #планирование #goodnotes #трекерпривычек\n\nОтвет на «ПЛАНЕР» (копируй):\nПривет! Вот планер 2027 — можно выбрать цвет и имя на обложке 🤍 https://tpsite-melnikksm08.msk1.amvera.tech/go/instagram",
+        "text": "В Buffer уже стоит напоминание на 20:00 МСК. По уведомлению открой Instagram, добавь музыку и обложку, затем опубликуй один раз.\n\nРилс 23 секунды, без звука: добавь спокойную музыку в Instagram. Обложка — cover.jpg.\n\nПодпись:\nЗаполняю планер на январь 🤍\n\nМой порядок:\n1. Цели месяца\n2. Важные даты в календаре\n3. Дела по неделям\n4. Обязательные платежи\n5. Трекер привычек: вода, сон, спорт, уход\n\nЭто цифровой планер 2027 для GoodNotes: 107 страниц, работает прямо в телефоне и на iPad.\n\nХочешь такой же? Напиши мне ПЛАНЕР в директ.\nСохрани, чтобы заполнить свой январь ✨\n\n#цифровойпланер #планер2027 #планирование #goodnotes #трекерпривычек\n\nОтвет на «ПЛАНЕР» (копируй):\nПривет! Вот планер 2027 — можно выбрать цвет и имя на обложке 🤍 https://tpsite-melnikksm08.msk1.amvera.tech/go/instagram",
         "files": [
           "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/ig_auto/270101_planer/reel_zapolnyayu_planer.mp4",
           "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/ig_auto/270101_planer/cover.jpg"
-        ]
+        ],
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b37868c1ce30ac4b7f86b80",
+        "buffer_due_utc": "2027-01-01T17:00:00.000Z",
+        "scheduling_type": "notification",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "tg01new",
@@ -550,65 +555,100 @@
         "text": "Почему во втором кадре мультика у тебя уже другой герой? 😅\n\nВ первом кадре у зайца длинные ушки и бордовый шарф. Во втором он почему-то в шапке, а в третьем вообще кот.\n\nЕсли ты забрала мой гайд по ИИ-мультикам, попробуй сегодня сделать одну маленькую сцену с телефона 🤎\n\nСначала создай картинку. Вот готовый промпт 👇\n\n«Маленький молочно-белый зайчонок с длинными ушами, левое ухо загнуто на кончике. На шее бордовый вязаный шарф. Зайчонок стоит на снегу и держит в лапках мандарин. Сзади заснеженные ёлки. Мягкая акварельная иллюстрация для детской книги, вертикальный кадр 9:16».\n\nСохрани понравившийся кадр. Теперь открой режим „изображение в видео“, загрузи эту картинку как первый кадр и опиши только движение 👇\n\n«Зайчонок медленно подносит мандарин к носу, нюхает его и улыбается. Камера неподвижна. Сохрани внешность героя, одежду и фон».\n\nДля следующей сцены снова прикрепи исходную картинку как образец персонажа, если в твоей нейросети есть такая функция. Так проще сохранить одни и те же ушки и шарф.\n\nА вот маленькое задание на вечер. Придумай, что зайчонок найдёт внутри мандарина 🍊"
       }
     ],
-    "buffer": [
+    "buffer": [],
+    "buffer_scheduled": [
+      {
+        "id": "buffer_existing_th_20270101_0957",
+        "ch": "threads",
+        "time": "09:57",
+        "approved": true,
+        "text": "Кто-нибудь уже начал новую жизнь или мы официально переносим её на понедельник, 4 января? 😂",
+        "buffer_status": "sent",
+        "buffer_post_id": "6b374e630d19fd9d74cb571b",
+        "buffer_due_utc": "2027-01-01T06:57:35.000Z",
+        "managed_by": "Buffer verified"
+      },
       {
         "id": "th270101dec",
         "ch": "threads",
         "time": "11:40",
         "approved": true,
-        "text": "В декабре я научилась создавать ботов, продавать цифровые продукты и делать мультики с помощью нейросетей.\n\nА ещё я научилась работать за два часа дневного сна ребёнка.\n\nПоследний навык считаю самым сложным 😂"
+        "text": "В декабре я научилась создавать ботов, продавать цифровые продукты и делать мультики с помощью нейросетей.\n\nА ещё я научилась работать за два часа дневного сна ребёнка.\n\nПоследний навык считаю самым сложным 😂",
+        "buffer_status": "sent",
+        "buffer_post_id": "6b375b4d57624d7ef79ea168",
+        "buffer_due_utc": "2027-01-01T08:40:00.000Z",
+        "managed_by": "Buffer verified"
       },
       {
         "id": "pin270101_vision",
         "ch": "pinterest",
-        "approved": false,
+        "approved": true,
         "time": "15:10",
         "board": "b2",
         "title": "Карта желаний 2027 своими руками — как сделать коллаж из фото за 3 шага",
         "text": "Как сделать карту желаний на 2027 год, если пока есть только папка с красивыми картинками? Выбери три желания, подбери к каждому фото и запиши первый шаг. Например, под снимком гор напиши, в каком месяце хочешь поехать. Сохрани идею для оформления ежедневника.",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins/270101/vision.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b37863a1ce30ac4b7f859e5",
+        "buffer_due_utc": "2027-01-01T12:10:00.000Z",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "pin270101_goals",
         "ch": "pinterest",
-        "approved": false,
+        "approved": true,
         "time": "17:20",
         "board": "b2",
         "title": "Цели на 2027 год — 5 идей для заполнения ежедневника",
         "text": "Что написать в целях на 2027 год? Вот пять примеров для планера по сферам жизни — дом, деньги, семья, хобби и работа. Выбери одну цель на январь и запиши, что сделаешь на этой неделе. Например, для портфолио начни с трёх любимых работ.",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins/270101/goals.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
-      },
-      {
-        "id": "pin270101_cartoon",
-        "ch": "pinterest",
-        "approved": false,
-        "time": "21:40",
-        "board": "b3",
-        "title": "Как сделать мультик с помощью ИИ на телефоне — анимация картинки для начинающих",
-        "text": "Хочешь оживить картинку с помощью нейросети? Создай персонажа, загрузи его в видеогенератор и опиши одно движение. Например, зайчонок в бордовом шарфе нюхает мандарин. Сохрани пошаговую инструкцию для первого ИИ-мультика.",
-        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins/270101/cartoon.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b37869057624d7ef7af6b05",
+        "buffer_due_utc": "2027-01-01T14:20:00.000Z",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "pin270101_tracker",
         "ch": "pinterest",
-        "approved": false,
+        "approved": true,
         "time": "19:30",
         "board": "b3",
         "title": "Трекер привычек на неделю — шаблон на 7 дней для телефона и печати",
         "text": "Сохрани пустой трекер привычек на неделю в телефон или распечатай. Впиши одно небольшое действие, например читать по пять страниц перед сном. Закрашивай кружок в каждый день, когда получилось. Шаблон подойдёт для ежедневника и цифрового планера на январь.",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins/270101/tracker.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786b05871fb99d55c479e",
+        "buffer_due_utc": "2027-01-01T16:30:00.000Z",
+        "managed_by": "Buffer MCP"
+      },
+      {
+        "id": "buffer_existing_th_20270101_2130",
+        "ch": "threads",
+        "time": "21:30",
+        "approved": true,
+        "text": "Вышла вынести мусор, а тут папарацци 😅 Промпт ниже 👇",
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b2fced42b0a8710744ab2b8",
+        "buffer_due_utc": "2027-01-01T18:30:00.000Z",
+        "managed_by": "Buffer existing"
+      },
+      {
+        "id": "pin270101_cartoon",
+        "ch": "pinterest",
+        "approved": true,
+        "time": "21:40",
+        "board": "b3",
+        "title": "Как сделать мультик с помощью ИИ на телефоне — анимация картинки для начинающих",
+        "text": "Хочешь оживить картинку с помощью нейросети? Создай персонажа, загрузи его в видеогенератор и опиши одно движение. Например, зайчонок в бордовом шарфе нюхает мандарин. Сохрани пошаговую инструкцию для первого ИИ-мультика.",
+        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins/270101/cartoon.jpg",
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786bd392b2fb2d3a395af",
+        "buffer_due_utc": "2027-01-01T18:40:00.000Z",
+        "managed_by": "Buffer MCP"
       }
     ]
   },
@@ -634,76 +674,87 @@
         "text": "Полезная просьба для ИИ, когда самой уже сложно выбрать между вариантами 🤍\n\n«Вот два описания сцены. Выпиши, что зритель буквально увидит в каждом кадре. Отдельно отметь всё, что можно понять только из моих пояснений. Предложи по одной видимой детали взамен».\n\nНапример, «кораблик скучает» трудно показать. А один кораблик у причала и три уплывающих вдаль уже рассказывают историю."
       }
     ],
-    "buffer": [
+    "buffer": [],
+    "buffer_scheduled": [
       {
         "id": "ks270103_pin1_v1",
         "ch": "pinterest",
         "time": "09:20",
         "text": "Промпт для ИИ-анимации. Попробуй оживить фото на телефоне. «Волна медленно поднимает бумажный кораблик и опускает обратно. Флаг неподвижен».",
-        "approved": false,
+        "approved": true,
         "title": "Промпт для ИИ-анимации — бумажный кораблик",
         "board": "b3",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p05.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786f5bb0f54f22d5ff74b",
+        "buffer_due_utc": "2027-01-03T06:20:00.000Z",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270103_threads1_v1",
         "ch": "threads",
         "time": "11:40",
         "text": "Фраза «сделай красиво» в промпте мне нравится своей честностью. Я и правда пока не знаю, чего хочу 😂 В такие моменты проще попросить три версии одной сцены — из бумаги, пластилина и шерсти.",
-        "approved": false,
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "approved": true,
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786ac5871fb99d55c45a9",
+        "buffer_due_utc": "2027-01-03T08:40:00.000Z",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270103_pin2_v1",
         "ch": "pinterest",
         "time": "13:40",
         "text": "Окна мастера маникюра. Шаблон объявления для бьюти-мастера. «Завтра в 15:00 есть окно на маникюр без покрытия. Займёт час. Для записи напиши “15”».",
-        "approved": false,
+        "approved": true,
         "title": "Окна мастера маникюра — текст для сторис",
         "board": "b5",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p06.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
-      },
-      {
-        "id": "ks270103_pin3_v1",
-        "ch": "pinterest",
-        "time": "17:20",
-        "text": "Страница идей для электронного ежедневника 2027: выдели в разделе заметок место для задумок, ссылок и даты пересмотра.",
-        "approved": false,
-        "title": "Страница идей для электронного ежедневника 2027",
-        "board": "b1",
-        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p07.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786fd85d68a419c25daf2",
+        "buffer_due_utc": "2027-01-03T10:40:00.000Z",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270103_threads2_v1",
         "ch": "threads",
         "time": "20:10",
         "text": "Представьте, что у вас появился помощник ровно на одну задачу и навсегда. Что отдаёте? Я разрываюсь между «разбери загрузки» и «найди тот самый скрин».",
-        "approved": false,
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "approved": true,
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786b41ce30ac4b7f88142",
+        "buffer_due_utc": "2027-01-03T17:10:00.000Z",
+        "managed_by": "Buffer MCP"
+      }
+    ],
+    "buffer_pending": [
+      {
+        "id": "ks270103_pin3_v1",
+        "ch": "pinterest",
+        "time": "17:20",
+        "text": "Страница идей для электронного ежедневника 2027: выдели в разделе заметок место для задумок, ссылок и даты пересмотра.",
+        "approved": true,
+        "title": "Страница идей для электронного ежедневника 2027",
+        "board": "b1",
+        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p07.jpg",
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270103_pin4_v1",
         "ch": "pinterest",
         "time": "22:40",
         "text": "План работы в декрете. Подготовь три коротких дела на выбор. Проверить ссылку, назвать файл или выбрать обложку. Оставь монтаж для длинного окна.",
-        "approved": false,
+        "approved": true,
         "title": "План работы в декрете — задачи с телефона",
         "board": "b2",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p08.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       }
     ]
   },
@@ -713,20 +764,6 @@
         "id": "cm20270104",
         "title": "💬 Комментарии и сообщения на сегодня",
         "text": "15–20 минут. Ищи в Threads по словам ниже, отвечай человеку по делу и меняй слова — один текст под всеми постами не копируй. Ссылку давай, только если она в тему.\n\n1) Нейросети (гайд)\n🔎 Искать: нейрофото, нейросеть фото, как сделать фото в нейросети, AI фото, мультик нейросеть, Higgsfield\n💬 Вариант: Оживить фото бесплатно умеет ГигаЧат, а фото со своим лицом дешевле делать через сервис с оплатой рублями. Сравнение и все шаги — в моём гайде: https://tpsite-melnikksm08.msk1.amvera.tech/go/threads\n💬 Ещё вариант: Если лицо получается не похожим — приложи 2–3 селфи сразу и начни промпт с фразы «Use my photo as the face reference, keep my facial features unchanged». У меня после этого перестало «уплывать» 🤍 Всё по шагам расписала в гайде: https://tpsite-melnikksm08.msk1.amvera.tech/go/threads\n\n2) Цели и планер на 2027\n🔎 Искать: цели на 2027, планер 2027, как поставить цели, итоги года, колесо баланса\n💬 Вариант: Мне помогает колесо баланса: закрашиваешь 8 сфер от 0 до 10 — и сразу видно, с чего начать 2027. Оно есть в моём цифровом планере: https://tpsite-melnikksm08.msk1.amvera.tech/go/threads\n💬 Ещё вариант: Я ставлю цели за один вечер: итоги года → колесо баланса → цели по сферам → 27 желаний. Сделала под это свой планер на iPad: https://tpsite-melnikksm08.msk1.amvera.tech/go/threads\n\n3) Мастера красоты (бот для записи)\n🔎 Искать: мастер маникюра, клиенты не приходят, запись в директ, бровист, лешмейкер, как записывать клиентов\n💬 Вариант: Попробуйте напоминание за сутки с кнопкой «подтверждаю» — неявок сразу меньше. Я такое настраиваю в боте для записи, вот демо для бровистов: t.me/studia_lisa_demo_bot?start=niche-brows-threads\n💬 Ещё вариант: А если клиентки пишут ночью — пусть отвечает бот 🙈 Показывает свободные окна и записывает сам. Демо для лешмейкеров: t.me/studia_lisa_demo_bot?start=niche-lashes-threads\n\n✉️ Ответы в директ Instagram (кто написал кодовое слово):\n\nГАЙД → Привет! 🤍 Держи гайд по нейросетям: https://tpsite-melnikksm08.msk1.amvera.tech/go/instagram Там всё по шагам с телефона, начни с главы 1. Если что-то не получится — пиши, помогу\n\nПЛАНЕР → Привет! 🤎 Вот все версии планера 2027: https://tpsite-melnikksm08.msk1.amvera.tech/go/instagram Есть с именем на обложке — подходит в подарок\n\nБОТ → Привет! 💅 Вот демо, как клиентка записывается к мастеру: t.me/studia_lisa_demo_bot?start=niche-manicure-ig Потыкай как клиентка, а потом расскажи, какая у тебя ниша — покажу, как будет у тебя\n\nАДВЕНТ → Привет! ✨ Вот конструктор адвент-календаря, есть бесплатная версия: https://tpsite-melnikksm08.msk1.amvera.tech/go/instagram"
-      },
-      {
-        "id": "ks270104_ig_v1",
-        "time": "18:30",
-        "title": "Instagram: карусель «А PDF удобно читать?»",
-        "text": "Опубликуй вручную слайды 1–6 по порядку. Первый — обложка.\n\nПодпись:\n«А где у меня это откроется?» — хороший вопрос, который стоит задать ещё до запуска цифрового продукта.\n\nСобрала пять проверок для PDF. Особенно люблю тест с длинной записью. Красивые пустые строчки легко обманывают глаз 🙈\n\nСохрани к следующему запуску и отправь той, кто сейчас собирает свой первый гайд.",
-        "files": [
-          "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/ig/4_1.jpg",
-          "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/ig/4_2.jpg",
-          "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/ig/4_3.jpg",
-          "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/ig/4_4.jpg",
-          "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/ig/4_5.jpg",
-          "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/ig/4_6.jpg"
-        ]
       }
     ],
     "auto": [
@@ -743,85 +780,115 @@
         "text": "Что бы я проверила перед тем, как отдать PDF читателю 📱\n\nОткрыла бы файл из папки загрузок. Посмотрела, понятно ли по названию, что внутри. Попробовала прочитать первую страницу без увеличения и вернуться из середины в оглавление.\n\nИ ещё один тест — отправить файл самой себе и открыть именно полученную копию. Сколько раз мы проверяем красивый исходник, а человеку достаётся совсем другая версия.\n\nМои цифровые материалы можно посмотреть здесь 🤍\nhttps://tpsite-melnikksm08.msk1.amvera.tech/go/telegram"
       }
     ],
-    "buffer": [
-      {
-        "id": "ks270104_pin1_v1",
-        "ch": "pinterest",
-        "time": "09:20",
-        "text": "Зимний ИИ-мультик. Промпт для анимации игрушки. «Красная машинка едет слева направо и замирает у ёлки. Камера неподвижна».",
-        "approved": false,
-        "title": "Зимний ИИ-мультик — движение в кадре",
-        "board": "b3",
-        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p09.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
-      },
+    "buffer": [],
+    "buffer_scheduled": [
       {
         "id": "ks270104_threads1_v1",
         "ch": "threads",
         "time": "11:40",
         "text": "У цифрового продукта есть очень строгий редактор. Это экран маленького телефона, на котором ты открываешь свой красивый PDF и видишь муравьёв.",
-        "approved": false,
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
-      },
-      {
-        "id": "ks270104_pin2_v1",
-        "ch": "pinterest",
-        "time": "13:40",
-        "text": "Планер на неделю 2027: впиши встречи в соответствующие дни, а короткие дела — в свободные поля. На изображении разворот второй недели из цифрового ежедневника.",
-        "approved": false,
-        "title": "Планер на неделю 2027 — оформление на планшете",
-        "board": "b1",
-        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p10.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "approved": true,
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786babb0f54f22d5fe7d8",
+        "buffer_due_utc": "2027-01-04T08:40:00.000Z",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270104_threads3_v1",
         "ch": "threads",
         "time": "15:30",
         "text": "В декабре я заработала 16 400 ₽. И если по моему блогу кажется, что я продала кучу планеров, то сейчас будет спойлер 😅\n\nБольшую часть денег мне принесла разработка на заказ. Например, для одной клиентки я сделала и финансовый планер, и бота, который выдаёт его после оплаты.\n\nЧто вам интереснее разобрать в цифрах — готовые продукты или заказы?",
-        "approved": false,
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
-      },
-      {
-        "id": "ks270104_pin3_v1",
-        "ch": "pinterest",
-        "time": "17:20",
-        "text": "Планер для блогера: в конструкторе цифрового планера можно выбрать страницы для контент-плана на месяц, идей, сценариев Reels и статистики. Собери свой набор страниц на сайте «Тёплый пиксель».",
-        "approved": false,
-        "title": "Планер для блога — контент-план и конструктор ежедневника",
-        "board": "b1",
-        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p11.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "approved": true,
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786bf7dc5efb2732b6de9",
+        "buffer_due_utc": "2027-01-04T12:30:00.000Z",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270104_threads2_v1",
         "ch": "threads",
         "time": "20:10",
         "text": "Какую страницу вы бы показали первой, если бы продавали ежедневник? Я бы открыла заполненный вторник. По нему сразу понятно, поместится ли туда моя жизнь.",
-        "approved": false,
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "approved": true,
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786c757624d7ef7af8858",
+        "buffer_due_utc": "2027-01-04T17:10:00.000Z",
+        "managed_by": "Buffer MCP"
+      }
+    ],
+    "buffer_pending": [
+      {
+        "id": "ks270104_pin1_v1",
+        "ch": "pinterest",
+        "time": "09:20",
+        "text": "Зимний ИИ-мультик. Промпт для анимации игрушки. «Красная машинка едет слева направо и замирает у ёлки. Камера неподвижна».",
+        "approved": true,
+        "title": "Зимний ИИ-мультик — движение в кадре",
+        "board": "b3",
+        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p09.jpg",
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
+      },
+      {
+        "id": "ks270104_pin2_v1",
+        "ch": "pinterest",
+        "time": "13:40",
+        "text": "Планер на неделю 2027: впиши встречи в соответствующие дни, а короткие дела — в свободные поля. На изображении разворот второй недели из цифрового ежедневника.",
+        "approved": true,
+        "title": "Планер на неделю 2027 — оформление на планшете",
+        "board": "b1",
+        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p10.jpg",
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
+      },
+      {
+        "id": "ks270104_pin3_v1",
+        "ch": "pinterest",
+        "time": "17:20",
+        "text": "Планер для блогера: в конструкторе цифрового планера можно выбрать страницы для контент-плана на месяц, идей, сценариев Reels и статистики. Собери свой набор страниц на сайте «Тёплый пиксель».",
+        "approved": true,
+        "title": "Планер для блога — контент-план и конструктор ежедневника",
+        "board": "b1",
+        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p11.jpg",
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270104_pin4_v1",
         "ch": "pinterest",
         "time": "22:40",
         "text": "Подтверждение записи. «Жду тебя завтра в 12:00 по адресу [адрес], вход со двора. Если планы изменились, напиши сюда». Подставь свои данные.",
-        "approved": false,
+        "approved": true,
         "title": "Шаблон для мастера — подтверждение записи",
         "board": "b5",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p12.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
+      }
+    ],
+    "buffer_instagram": [
+      {
+        "id": "ks270104_ig_v1",
+        "time": "18:30",
+        "title": "Instagram: карусель «А PDF удобно читать?»",
+        "text": "Уже запланировано в Buffer автоматически. Не публиковать вручную.\n\nПодпись:\n«А где у меня это откроется?» — хороший вопрос, который стоит задать ещё до запуска цифрового продукта.\n\nСобрала пять проверок для PDF. Особенно люблю тест с длинной записью. Красивые пустые строчки легко обманывают глаз 🙈\n\nСохрани к следующему запуску и отправь той, кто сейчас собирает свой первый гайд.",
+        "files": [
+          "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/ig/4_1.jpg",
+          "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/ig/4_2.jpg",
+          "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/ig/4_3.jpg",
+          "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/ig/4_4.jpg",
+          "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/ig/4_5.jpg",
+          "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/ig/4_6.jpg"
+        ],
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786cf85d68a419c25c8cb",
+        "buffer_due_utc": "2027-01-04T15:30:00.000Z",
+        "scheduling_type": "automatic",
+        "managed_by": "Buffer MCP"
       }
     ]
   },
@@ -848,13 +915,18 @@
     "manual": [
       {
         "id": "ig05pr",
-        "title": "Instagram: короткий рилс «Пропустила один день и всё бросила?»",
+        "title": "Instagram: короткий рилс «Пропустила один день и всё бросила?» · напоминание Buffer",
         "time": "21:00",
-        "text": "Рилс 7 секунд, без звука: добавь музыку в Instagram. Обложка — cover.jpg.\n\nПодпись:\nПропустила один день и всё бросила? Не начинай заново, просто продолжай 🤍\n\nКак вести трекер привычек и не бросить:\n1. Начни с 3 привычек, а не с 10.\n2. Отмечай раз в день, например вечером.\n3. Пустой кружок — это не провал. Закрась следующий.\n\nХочешь такой трекер в телефон или на iPad? Он внутри моего цифрового планера 2027. Напиши ПРИВЫЧКИ в директ, пришлю ссылку.\n\nСохрани, чтобы вернуться, когда захочется всё бросить ✨\n\n#трекерпривычек #цифровойпланер #планер2027 #полезныепривычки #goodnotes\n\nОтвет на «ПРИВЫЧКИ» (копируй):\nПривет! Вот планер 2027 с трекером привычек на каждый месяц 🤍 https://tpsite-melnikksm08.msk1.amvera.tech/go/instagram",
+        "text": "В Buffer уже стоит напоминание на 21:00 МСК. По уведомлению открой Instagram, добавь музыку и обложку, затем опубликуй один раз.\n\nРилс 7 секунд, без звука: добавь музыку в Instagram. Обложка — cover.jpg.\n\nПодпись:\nПропустила один день и всё бросила? Не начинай заново, просто продолжай 🤍\n\nКак вести трекер привычек и не бросить:\n1. Начни с 3 привычек, а не с 10.\n2. Отмечай раз в день, например вечером.\n3. Пустой кружок — это не провал. Закрась следующий.\n\nХочешь такой трекер в телефон или на iPad? Он внутри моего цифрового планера 2027. Напиши ПРИВЫЧКИ в директ, пришлю ссылку.\n\nСохрани, чтобы вернуться, когда захочется всё бросить ✨\n\n#трекерпривычек #цифровойпланер #планер2027 #полезныепривычки #goodnotes\n\nОтвет на «ПРИВЫЧКИ» (копируй):\nПривет! Вот планер 2027 с трекером привычек на каждый месяц 🤍 https://tpsite-melnikksm08.msk1.amvera.tech/go/instagram",
         "files": [
           "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/ig_auto/270105_privychki/reel.mp4",
           "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/ig_auto/270105_privychki/cover.jpg"
-        ]
+        ],
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786da1ce30ac4b7f88bf1",
+        "buffer_due_utc": "2027-01-05T18:00:00.000Z",
+        "scheduling_type": "notification",
+        "managed_by": "Buffer MCP"
       }
     ],
     "auto": [
@@ -871,85 +943,90 @@
         "text": "Маленькая автоматизация для тех, кому часто пишут «а где файл?»\n\nСохрани в заметках заготовку 👇\n\n«Привет! Подскажи, пожалуйста, на каком шаге остановилась? Не видишь кнопку скачивания или файл скачался, но не открывается? И с какого ты устройства?»\n\nА дальше раздели ответы. В первом случае пригодится скрин с кнопкой, во втором — инструкция для устройства. Можно дать заметкам короткие названия «кнопка» и «открыть», чтобы находить их через поиск."
       }
     ],
-    "buffer": [
-      {
-        "id": "ks270105_pin1_v1",
-        "ch": "pinterest",
-        "time": "09:20",
-        "text": "Раскадровка для мультика. Сначала покажи комнату, потом ключ на коврике, затем открытую дверь. Этот порядок помогает рассказать историю без озвучки.",
-        "approved": false,
-        "title": "Раскадровка для мультика с ИИ — три плана",
-        "board": "b3",
-        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p13.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
-      },
+    "buffer": [],
+    "buffer_scheduled": [
       {
         "id": "ks270105_threads1_v1",
         "ch": "threads",
         "time": "11:40",
         "text": "Как уложить идею мультика в 3 кадра?\n\n1. Ёжик несёт домой яблоко.\n2. Яблоко застревает в дверях.\n3. Ёжик садится на пороге и начинает есть 😂\n\nВот и весь сценарий. Попробуйте поменять только героя и предмет.",
-        "approved": false,
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "approved": true,
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786ca57624d7ef7af88e6",
+        "buffer_due_utc": "2027-01-05T08:40:00.000Z",
+        "managed_by": "Buffer MCP"
+      }
+    ],
+    "buffer_pending": [
+      {
+        "id": "ks270105_pin1_v1",
+        "ch": "pinterest",
+        "time": "09:20",
+        "text": "Раскадровка для мультика. Сначала покажи комнату, потом ключ на коврике, затем открытую дверь. Этот порядок помогает рассказать историю без озвучки.",
+        "approved": true,
+        "title": "Раскадровка для мультика с ИИ — три плана",
+        "board": "b3",
+        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p13.jpg",
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270105_pin2_v1",
         "ch": "pinterest",
         "time": "13:40",
         "text": "Постановка целей на 2027 год. Пример для цифрового продукта. «Я закончу, когда открою PDF на телефоне и пройду все ссылки». Запиши свой критерий рядом с задачей.",
-        "approved": false,
+        "approved": true,
         "title": "Постановка целей на 2027 год — критерий готовности",
         "board": "b2",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p14.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270105_threads3_v1",
         "ch": "threads",
         "time": "15:30",
         "text": "В первой сцене у зайца бордовый шарф. Во второй он уже в шапке. В третьей это вообще другой заяц 😂\n\nКто забрал мой гайд по ИИ-мультикам, покажите первый кадр, если уже пробовали. А если застряли, то на чём — придумать сюжет, сохранить героя или оживить картинку?",
-        "approved": false,
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "approved": true,
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270105_pin3_v1",
         "ch": "pinterest",
         "time": "17:20",
         "text": "Работа с телефона. Пока дома тихо, удобно исправить титры, разложить файлы и набросать описание. Озвучку вынеси в отдельную строку ежедневника.",
-        "approved": false,
+        "approved": true,
         "title": "Работа с телефона — список дел для планера",
         "board": "b1",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p15.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270105_threads2_v1",
         "ch": "threads",
         "time": "20:10",
         "text": "Кто работает с телефона, где вы храните фразы, которые постоянно приходится печатать? В заметках, в избранном или в чате с собой, где они тут же исчезают под списком продуктов?",
-        "approved": false,
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "approved": true,
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270105_pin4_v1",
         "ch": "pinterest",
         "time": "22:40",
         "text": "Автоматизация переписки. Раздели заготовки по темам «До визита», «Запись» и «После визита». Оставь в каждой место для имени и вопроса.",
-        "approved": false,
+        "approved": true,
         "title": "Автоматизация переписки — шаблоны для мастера",
         "board": "b5",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p16.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       }
     ]
   },
@@ -957,13 +1034,18 @@
     "manual": [
       {
         "id": "ig07mr",
-        "title": "Instagram: короткий рилс «Не смотри, если голодная»",
+        "title": "Instagram: короткий рилс «Не смотри, если голодная» · напоминание Buffer",
         "time": "21:00",
-        "text": "Рилс 7 секунд, без звука: добавь музыку в Instagram. Обложка — cover.jpg.\n\nПодпись:\nНе смотри, если голодная. Это иконки, а не мармелад 🍬\n\nКак поменять иконки на iPhone:\n1. Сохрани картинку иконки в «Фото».\n2. Открой «Команды» и создай команду «Открыть приложение».\n3. Добавь её на экран «Домой» и выбери свою картинку.\n\nСамо приложение остаётся на месте, меняется только вид.\n\nХочешь такой экран? В наборе 30 мармеладных иконок, 2 обоев и инструкция. Напиши МАРМЕЛАД в директ, пришлю ссылку.\n\nСохрани, чтобы не потерять инструкцию ✨\n\n#иконкидляайфона #эстетичныйтелефон #оформлениеайфона #иконкиios #обоинателефон\n\nОтвет на «МАРМЕЛАД» (копируй):\nПривет! Вот мармеладный набор: 30 иконок, обои и инструкция 🍬 https://tpsite-melnikksm08.msk1.amvera.tech/go/instagram",
+        "text": "В Buffer уже стоит напоминание на 21:00 МСК. По уведомлению открой Instagram, добавь музыку и обложку, затем опубликуй один раз.\n\nРилс 7 секунд, без звука: добавь музыку в Instagram. Обложка — cover.jpg.\n\nПодпись:\nНе смотри, если голодная. Это иконки, а не мармелад 🍬\n\nКак поменять иконки на iPhone:\n1. Сохрани картинку иконки в «Фото».\n2. Открой «Команды» и создай команду «Открыть приложение».\n3. Добавь её на экран «Домой» и выбери свою картинку.\n\nСамо приложение остаётся на месте, меняется только вид.\n\nХочешь такой экран? В наборе 30 мармеладных иконок, 2 обоев и инструкция. Напиши МАРМЕЛАД в директ, пришлю ссылку.\n\nСохрани, чтобы не потерять инструкцию ✨\n\n#иконкидляайфона #эстетичныйтелефон #оформлениеайфона #иконкиios #обоинателефон\n\nОтвет на «МАРМЕЛАД» (копируй):\nПривет! Вот мармеладный набор: 30 иконок, обои и инструкция 🍬 https://tpsite-melnikksm08.msk1.amvera.tech/go/instagram",
         "files": [
           "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/ig_auto/270107_marmelad/reel.mp4",
           "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/ig_auto/270107_marmelad/cover.jpg"
-        ]
+        ],
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786ea85d68a419c25d478",
+        "buffer_due_utc": "2027-01-07T18:00:00.000Z",
+        "scheduling_type": "notification",
+        "managed_by": "Buffer MCP"
       }
     ],
     "auto": [
@@ -980,85 +1062,86 @@
         "text": "Как снять целую сцену на столе и самой остаться за кадром?\n\nПоставь телефон на устойчивую опору. Сними пустой стол, потом положи в кадр варежку. Для каждого следующего фото двигай её на пару сантиметров к кружке. Перед снимком убирай руку.\n\nСобери фотографии в редакторе и задай им одинаковую короткую длительность. На последнем кадре задержись подольше — пусть варежка наконец погреется ☕️"
       }
     ],
-    "buffer": [
+    "buffer": [],
+    "buffer_pending": [
       {
         "id": "ks270107_pin1_v1",
         "ch": "pinterest",
         "time": "09:20",
         "text": "Звуки для монтажа мультфильма. Запиши три бытовых звука по отдельности. Совмести начало каждого с действием на экране и послушай переходы в наушниках.",
-        "approved": false,
+        "approved": true,
         "title": "Звуки для монтажа мультфильма на телефоне",
         "board": "b3",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p21.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270107_threads1_v1",
         "ch": "threads",
         "time": "11:40",
         "text": "Семейный мультик можно начать с вопроса «а что делали игрушки, пока мы гуляли?». Мне уже жалко пылесос, которому в этой истории точно достанется роль злодея.",
-        "approved": false,
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "approved": true,
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270107_pin2_v1",
         "ch": "pinterest",
         "time": "13:40",
         "text": "Контент мастера маникюра. Сними одну работу с трёх ракурсов с разрешения клиента. Для карточки услуги выбери снимок, где лучше всего виден оттенок.",
-        "approved": false,
+        "approved": true,
         "title": "Контент мастера маникюра — идеи фото",
         "board": "b5",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p22.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270107_threads3_v1",
         "ch": "threads",
         "time": "15:30",
         "text": "Давайте соберём карту желаний из обычных фото в телефоне. Без вилл и частных самолётов 😅\n\nЯ бы добавила скрин уведомления о первой оплате. Хочу, чтобы в этом году чаще приходило такое, пока я гуляю с сыном.\n\nА какое фото из вашей галереи туда попало бы?",
-        "approved": false,
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "approved": true,
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270107_pin3_v1",
         "ch": "pinterest",
         "time": "17:20",
         "text": "Список покупок на неделю: добавь раздел «Меню и покупки» в свой цифровой планер. В конструкторе можно выбрать нужные страницы, стиль и цвет.",
-        "approved": false,
+        "approved": true,
         "title": "Список покупок на неделю — конструктор цифрового планера",
         "board": "b1",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p23.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270107_threads2_v1",
         "ch": "threads",
         "time": "20:10",
         "text": "Попросила бы нейросеть сделать мне новогоднее фото с идеально убранной квартирой.\n\nХотя нет. Близкие сразу поймут, что это ИИ 😂",
-        "approved": false,
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "approved": true,
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270107_pin4_v1",
         "ch": "pinterest",
         "time": "22:40",
         "text": "Электронный планер для телефона: выбери стиль, цвет, имя, даты и страницы. Пиши и сохраняй записи в браузере, меняй шрифт и добавляй наклейки. В покупку также входят PDF для iPad, ноутбука, печати А4 и телефона. На изображении два кадра записи реальной браузерной версии.",
-        "approved": false,
+        "approved": true,
         "title": "Электронный планер для телефона — конструктор планера 2027",
         "board": "b1",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p24.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       }
     ]
   },
@@ -1166,85 +1249,86 @@
         "text": "Почему у ёжика в мультике вдруг две вишни? 🍒\n\nПроверь, как написан запрос. «Возле ёжика лежит вишня. Ёжик берёт вишню с ветки». Здесь даже я представила две ягоды.\n\nПопробуй точнее 👇\n«На снегу перед ёжиком одна вишня. Он касается её лапкой. Эта же ягода медленно катится вправо. В кадре остаётся одна вишня».\n\nЕсли дубль всё равно чудит, сократи движение до одного касания и посмотри, на какой секунде появляется лишнее."
       }
     ],
-    "buffer": [
+    "buffer": [],
+    "buffer_pending": [
       {
         "id": "ks270106_pin1_v1",
         "ch": "pinterest",
         "time": "09:20",
         "text": "Промпт для мультика на телефоне. Запрос для оживления картинки. «Маленький ёжик толкает вишню. Она катится вправо, на снегу остаётся бороздка. Крупный план».",
-        "approved": false,
+        "approved": true,
         "title": "Промпт для мультика на телефоне — войлочный ёжик",
         "board": "b3",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p17.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270106_threads1_v1",
         "ch": "threads",
         "time": "11:40",
         "text": "Мой любимый жанр рабочих заметок в декрете — послание себе из прошлого. «Открой третий вариант. Второй даже не смотри». Спасибо, добрый человек.",
-        "approved": false,
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "approved": true,
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270106_pin2_v1",
         "ch": "pinterest",
         "time": "13:40",
         "text": "Трекер привычек на январь 2027: выбери три привычки, отмечай их ежедневно и продолжай даже после пропущенного дня. На фото настоящая страница трекера из планера.",
-        "approved": false,
+        "approved": true,
         "title": "Трекер привычек на январь 2027 — цифровой планер",
         "board": "b1",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p18.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270106_threads3_v1",
         "ch": "threads",
         "time": "15:30",
         "text": "Я уже доверила ChatGPT печенье. Печенье сгорело 😂\n\nТеперь представила, что он составляет мне рабочий день в декрете.\n\n«С 14 до 16, пока ребёнок спит…»\n\nА с ребёнком ты это согласовал?",
-        "approved": false,
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "approved": true,
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270106_pin3_v1",
         "ch": "pinterest",
         "time": "17:20",
         "text": "Ежедневник для мамы. Запиши название файла, готовый шаг и следующее действие. Пример для монтажа — «Ролик 02, титры готовы, подобрать звук».",
-        "approved": false,
+        "approved": true,
         "title": "Ежедневник для мамы — как вернуться к работе",
         "board": "b1",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p19.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270106_threads2_v1",
         "ch": "threads",
         "time": "20:10",
         "text": "У меня к тем, кто красиво оформляет телефон, один вопрос. Вы через неделю помните, какая из шести бежевых иконок открывает банк? 😂",
-        "approved": false,
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "approved": true,
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270106_pin4_v1",
         "ch": "pinterest",
         "time": "22:40",
         "text": "Планер для мамы: в конструкторе выбери раздел «Время для мамы» и отметь моменты на неделе, которые можешь оставить себе. На изображении реальное превью страницы.",
-        "approved": false,
+        "approved": true,
         "title": "Планер для мамы — личное время в декрете",
         "board": "b2",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p20.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       }
     ]
   },
@@ -1252,13 +1336,18 @@
     "manual": [
       {
         "id": "ig08nk",
-        "title": "Instagram: рилс «Села спланировать январь за 5 минут»",
+        "title": "Instagram: рилс «Села спланировать январь за 5 минут» · напоминание Buffer",
         "time": "21:00",
-        "text": "Рилс 10–12 секунд, без звука: добавь музыку в Instagram. Обложка — cover.jpg.\n\nПодпись:\nПлан на январь: выбрать наклейку.\nСтатус: выполнено 🐼\n\nСиничка не подошла, панда осталась. Остальные дела подождут.\nОтправь той, кто планирует так же ✨\n\n#планирование #цифровойпланер #наклейки #планер2027 #юмор",
+        "text": "В Buffer уже стоит напоминание на 21:00 МСК. По уведомлению открой Instagram, добавь музыку и обложку, затем опубликуй один раз.\n\nРилс 10–12 секунд, без звука: добавь музыку в Instagram. Обложка — cover.jpg.\n\nПодпись:\nПлан на январь: выбрать наклейку.\nСтатус: выполнено 🐼\n\nСиничка не подошла, панда осталась. Остальные дела подождут.\nОтправь той, кто планирует так же ✨\n\n#планирование #цифровойпланер #наклейки #планер2027 #юмор",
         "files": [
           "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/ig_auto/270108_naklejka/reel.mp4",
           "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/ig_auto/270108_naklejka/cover.jpg"
-        ]
+        ],
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786f54ded4d9c91e41dc6",
+        "buffer_due_utc": "2027-01-08T18:00:00.000Z",
+        "scheduling_type": "notification",
+        "managed_by": "Buffer MCP"
       }
     ],
     "auto": [
@@ -1275,85 +1364,86 @@
         "text": "Задание на пятницу для тех, у кого в заметках лежит пачка идей для блога ✨\n\nСкопируй их в чат с ИИ и добавь просьбу 👇\n\n«Раздели идеи на три группы. Могу снять экран сегодня. Нужен пример или реквизит. Сначала надо проверить факты. Для каждой идеи назови первый шаг. Если данных мало, задай вопрос. Не придумывай за меня личные истории».\n\nЯ бы начала с той, для которой уже есть готовый пример в галерее. А ты?"
       }
     ],
-    "buffer": [
+    "buffer": [],
+    "buffer_pending": [
       {
         "id": "ks270108_pin1_v1",
         "ch": "pinterest",
         "time": "09:20",
         "text": "Как снять Reels без лица: открой настоящий разворот цифрового планера, покажи одно действие и приблизь деталь. Для записи экрана используй демонстрационные данные.",
-        "approved": false,
+        "approved": true,
         "title": "Как снять Reels без лица — цифровой продукт",
         "board": "b3",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p25.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270108_threads1_v1",
         "ch": "threads",
         "time": "11:40",
         "text": "Мастера, представьте, что сегодня вам больше не придётся отвечать на один вопрос в личке. Какой убираем?\n\n«Сколько стоит?», «А на завтра есть окошко?» или «А где вы находитесь?»\n\nСобираю идеи, что первым делом вынести в бота.",
-        "approved": false,
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "approved": true,
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270108_pin2_v1",
         "ch": "pinterest",
         "time": "13:40",
         "text": "Планирование по энергии. Для спокойного дня оставь сортировку фото, для обычного — подпись, для самого бодрого — сценарий. Выбирай по состоянию.",
-        "approved": false,
+        "approved": true,
         "title": "Планирование по энергии — дела на неделю",
         "board": "b2",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p26.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270108_threads3_v1",
         "ch": "threads",
         "time": "15:30",
         "text": "В моём магазине можно купить планер, пока я сплю. Но когда я сама тестировала оплату, я сидела и ждала сразу две вещи 😂\n\nПридёт ли мне уведомление о покупке и получу ли я как покупатель свой файл.\n\nА вы после оплаты цифрового продукта где первым делом ищете файл — на странице оплаты, в почте или в боте?",
-        "approved": false,
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "approved": true,
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270108_pin3_v1",
         "ch": "pinterest",
         "time": "17:20",
         "text": "Итоги недели в планере. Что хочется повторить? У чего появился новый срок? Что потеряло смысл? Сделай три пометки на полях еженедельника.",
-        "approved": false,
+        "approved": true,
         "title": "Итоги недели в планере 2027 — три вопроса",
         "board": "b1",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p27.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270108_threads2_v1",
         "ch": "threads",
         "time": "20:10",
         "text": "Пятничный вопрос тем, кто делает что-то своё. Какую мелочь вы доделали на этой неделе, за которую никто не догадается похвалить? Исправленные ссылки тоже считаются 🤍",
-        "approved": false,
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "approved": true,
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       },
       {
         "id": "ks270108_pin4_v1",
         "ch": "pinterest",
         "time": "22:40",
         "text": "Планер для мастера: в конструкторе добавь страницы «Клиенты и заказы», чтобы вести записи, карточки клиентов, цены и доход. На изображении реальное превью страницы «Заказы и записи».",
-        "approved": false,
+        "approved": true,
         "title": "Планер для мастера — журнал записи клиентов и заказов",
         "board": "b5",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p28.jpg",
         "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "buffer_status": "pending_capacity",
+        "managed_by": "Buffer MCP"
       }
     ]
   },
@@ -1420,12 +1510,98 @@
         "text": "Утром у нас был вязаный заяц. Как оставить его узнаваемым во всех трёх кадрах? 🐰\n\nСохрани удачный первый кадр. Если в твоей нейросети можно прикрепить образец персонажа, используй эту же картинку для следующих сцен.\n\nВ каждом запросе оставь одну и ту же строчку 👇\n«Крошечный вязаный заяц, бордовый шарф, длинные уши, круглый белый хвост. Мандарин ростом с зайца».\n\nМеняй только действие.\n01 — заяц упирается лапами в мандарин.\n02 — тянет вверх и падает на попу.\n03 — катит мандарин к дому.\n\nПеред анимацией поставь три картинки рядом. Проверь уши, шарф и размер мандарина. Одну картинку переделать проще, чем целый ролик."
       }
     ],
-    "manual": [
+    "manual": [],
+    "buffer": [],
+    "buffer_scheduled": [
+      {
+        "id": "ks270102_pin1_v1",
+        "ch": "pinterest",
+        "time": "09:20",
+        "text": "ИИ-мультик на телефоне. Заяц находит мандарин, пробует поднять и катит до двери. Для первой анимации оставь камеру на месте.",
+        "approved": true,
+        "title": "ИИ-мультик на телефоне — сюжет на три кадра",
+        "board": "b3",
+        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p01.jpg",
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786cb392b2fb2d3a396f1",
+        "buffer_due_utc": "2027-01-02T06:20:00.000Z",
+        "managed_by": "Buffer MCP"
+      },
+      {
+        "id": "ks270102_threads1_v1",
+        "ch": "threads",
+        "time": "11:40",
+        "text": "Бесплатный гайд по ИИ-мультикам забрали, а теперь давайте придумаем первую серию вместе 🍊\n\nЗаяц нашёл мандарин размером с себя. Поднять не может, бросить жалко. Как ему дотащить его домой?\n\nЯ за санки. В 12:30 по Москве покажу в телеграме свой финал и дам промпт для первого кадра.",
+        "approved": true,
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b37868e5871fb99d55c43d0",
+        "buffer_due_utc": "2027-01-02T08:40:00.000Z",
+        "managed_by": "Buffer MCP"
+      },
+      {
+        "id": "ks270102_pin2_v1",
+        "ch": "pinterest",
+        "time": "13:40",
+        "text": "Цифровой планер 2027: запиши важные даты в календарь, а дела месяца — в отдельные поля. На изображении реальный январский разворот.",
+        "approved": true,
+        "title": "Цифровой планер 2027 — как оформить январь",
+        "board": "b1",
+        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p02.jpg",
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786d21ce30ac4b7f88baf",
+        "buffer_due_utc": "2027-01-02T10:40:00.000Z",
+        "managed_by": "Buffer MCP"
+      },
+      {
+        "id": "ks270102_pin3_v1",
+        "ch": "pinterest",
+        "time": "17:20",
+        "text": "Цели на 2027 год: выбери три главные, распредели по сферам жизни и запиши первый конкретный шаг. На фото страница целей из цифрового планера 2027.",
+        "approved": true,
+        "title": "Цели на 2027 год — три главные цели в цифровом планере",
+        "board": "b2",
+        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p03.jpg",
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786dd1ce30ac4b7f88eee",
+        "buffer_due_utc": "2027-01-02T14:20:00.000Z",
+        "managed_by": "Buffer MCP"
+      },
+      {
+        "id": "ks270102_threads2_v1",
+        "ch": "threads",
+        "time": "20:10",
+        "text": "Очень люблю задачи, которые можно закончить с телефона одной рукой. А потом встречается «просто перетащи этот слой на два миллиметра». Ну всё, зовите вторую руку.",
+        "approved": true,
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786a885d68a419c25b7b9",
+        "buffer_due_utc": "2027-01-02T17:10:00.000Z",
+        "managed_by": "Buffer MCP"
+      },
+      {
+        "id": "ks270102_pin4_v1",
+        "ch": "pinterest",
+        "time": "22:40",
+        "text": "Блог в декрете. Выбери одно короткое действие с понятным концом. За четверть часа можно набросать три начала поста и обвести самое живое.",
+        "approved": true,
+        "title": "Как начать блог в декрете — маленькая цель",
+        "board": "b2",
+        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p04.jpg",
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786ea7dc5efb2732b7b26",
+        "buffer_due_utc": "2027-01-02T19:40:00.000Z",
+        "managed_by": "Buffer MCP"
+      }
+    ],
+    "buffer_instagram": [
       {
         "id": "ks270102_ig_v1",
         "time": "21:00",
         "title": "Instagram: карусель «Заяц, мандарин и один телефон»",
-        "text": "Опубликуй вручную слайды 1–6 по порядку. Первый — обложка.\n\nПодпись:\nА если герой совсем маленький, а мандарин о-о-очень большой? 🍊\n\nЛистай, если хочется сделать мультик с телефона, а на этапе «придумать сюжет» уже хочется закрыть редактор. Внутри есть запрос для первой картинки и подсказки для монтажа.\n\nКакой предмет ты бы дала зайцу в следующей серии?",
+        "text": "Уже запланировано в Buffer автоматически. Не публиковать вручную.\n\nПодпись:\nА если герой совсем маленький, а мандарин о-о-очень большой? 🍊\n\nЛистай, если хочется сделать мультик с телефона, а на этапе «придумать сюжет» уже хочется закрыть редактор. Внутри есть запрос для первой картинки и подсказки для монтажа.\n\nКакой предмет ты бы дала зайцу в следующей серии?",
         "files": [
           "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/ig/2_1.jpg",
           "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/ig/2_2.jpg",
@@ -1433,79 +1609,31 @@
           "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/ig/2_4.jpg",
           "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/ig/2_5.jpg",
           "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/ig/2_6.jpg"
-        ]
+        ],
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b3786a8bb0f54f22d5fe67c",
+        "buffer_due_utc": "2027-01-02T18:00:00.000Z",
+        "scheduling_type": "automatic",
+        "managed_by": "Buffer MCP"
       }
-    ],
-    "buffer": [
+    ]
+  },
+  "2027-01-09": {
+    "manual": [],
+    "auto": [],
+    "buffer": [],
+    "buffer_scheduled": [
       {
-        "id": "ks270102_pin1_v1",
-        "ch": "pinterest",
-        "time": "09:20",
-        "text": "ИИ-мультик на телефоне. Заяц находит мандарин, пробует поднять и катит до двери. Для первой анимации оставь камеру на месте.",
-        "approved": false,
-        "title": "ИИ-мультик на телефоне — сюжет на три кадра",
-        "board": "b3",
-        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p01.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
-      },
-      {
-        "id": "ks270102_threads1_v1",
+        "id": "buffer_existing_th_20270109_1500",
         "ch": "threads",
-        "time": "11:40",
-        "text": "Бесплатный гайд по ИИ-мультикам забрали, а теперь давайте придумаем первую серию вместе 🍊\n\nЗаяц нашёл мандарин размером с себя. Поднять не может, бросить жалко. Как ему дотащить его домой?\n\nЯ за санки. В 12:30 по Москве покажу в телеграме свой финал и дам промпт для первого кадра.",
-        "approved": false,
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
-      },
-      {
-        "id": "ks270102_pin2_v1",
-        "ch": "pinterest",
-        "time": "13:40",
-        "text": "Цифровой планер 2027: запиши важные даты в календарь, а дела месяца — в отдельные поля. На изображении реальный январский разворот.",
-        "approved": false,
-        "title": "Цифровой планер 2027 — как оформить январь",
-        "board": "b1",
-        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p02.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
-      },
-      {
-        "id": "ks270102_pin3_v1",
-        "ch": "pinterest",
-        "time": "17:20",
-        "text": "Цели на 2027 год: выбери три главные, распредели по сферам жизни и запиши первый конкретный шаг. На фото страница целей из цифрового планера 2027.",
-        "approved": false,
-        "title": "Цели на 2027 год — три главные цели в цифровом планере",
-        "board": "b2",
-        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p03.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
-      },
-      {
-        "id": "ks270102_threads2_v1",
-        "ch": "threads",
-        "time": "20:10",
-        "text": "Очень люблю задачи, которые можно закончить с телефона одной рукой. А потом встречается «просто перетащи этот слой на два миллиметра». Ну всё, зовите вторую руку.",
-        "approved": false,
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
-      },
-      {
-        "id": "ks270102_pin4_v1",
-        "ch": "pinterest",
-        "time": "22:40",
-        "text": "Блог в декрете. Выбери одно короткое действие с понятным концом. За четверть часа можно набросать три начала поста и обвести самое живое.",
-        "approved": false,
-        "title": "Как начать блог в декрете — маленькая цель",
-        "board": "b2",
-        "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p04.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
-        "content_approved": true,
-        "buffer_sync_hold": "direct_scheduling_in_progress"
+        "time": "15:00",
+        "approved": true,
+        "text": "Как за минуту узнать, ищут ли люди твой цифровой продукт 🔍\n\nВбей тему в поиск Pinterest и посмотри подсказки. Это то, что реально ищут, — бесплатное исследование спроса.\n\nБольше такого — в моём канале, он в шапке профиля.",
+        "buffer_status": "scheduled",
+        "buffer_post_id": "6b36dead7dc5efb273ebca58",
+        "buffer_due_utc": "2027-01-09T12:00:00.000Z",
+        "managed_by": "Buffer MCP",
+        "note": "Перенесено со 2 января, чтобы не превышать норму 2 ветки в выходные."
       }
     ]
   }
