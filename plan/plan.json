@@ -515,7 +515,7 @@
       {
         "id": "ig01pl",
         "title": "Instagram: рилс «Заполняю планер на январь» (выложи сама с музыкой)",
-        "time": "14:00",
+        "time": "20:00",
         "text": "Рилс 23 секунды, без звука: добавь спокойную музыку в Instagram. Обложка — cover.jpg.\n\nПодпись:\nЗаполняю планер на январь 🤍\n\nМой порядок:\n1. Цели месяца\n2. Важные даты в календаре\n3. Дела по неделям\n4. Обязательные платежи\n5. Трекер привычек: вода, сон, спорт, уход\n\nЭто цифровой планер 2027 для GoodNotes: 107 страниц, работает прямо в телефоне и на iPad.\n\nХочешь такой же? Напиши мне ПЛАНЕР в директ.\nСохрани, чтобы заполнить свой январь ✨\n\n#цифровойпланер #планер2027 #планирование #goodnotes #трекерпривычек\n\nОтвет на «ПЛАНЕР» (копируй):\nПривет! Вот планер 2027 — можно выбрать цвет и имя на обложке 🤍 https://tpsite-melnikksm08.msk1.amvera.tech/go/instagram",
         "files": [
           "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/ig_auto/270101_planer/reel_zapolnyayu_planer.mp4",
@@ -561,46 +561,54 @@
       {
         "id": "pin270101_vision",
         "ch": "pinterest",
-        "approved": true,
-        "time": "12:00",
+        "approved": false,
+        "time": "15:10",
         "board": "b2",
         "title": "Карта желаний 2027 своими руками — как сделать коллаж из фото за 3 шага",
         "text": "Как сделать карту желаний на 2027 год, если пока есть только папка с красивыми картинками? Выбери три желания, подбери к каждому фото и запиши первый шаг. Например, под снимком гор напиши, в каком месяце хочешь поехать. Сохрани идею для оформления ежедневника.",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins/270101/vision.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "pin270101_goals",
         "ch": "pinterest",
-        "approved": true,
-        "time": "13:10",
+        "approved": false,
+        "time": "17:20",
         "board": "b2",
         "title": "Цели на 2027 год — 5 идей для заполнения ежедневника",
         "text": "Что написать в целях на 2027 год? Вот пять примеров для планера по сферам жизни — дом, деньги, семья, хобби и работа. Выбери одну цель на январь и запиши, что сделаешь на этой неделе. Например, для портфолио начни с трёх любимых работ.",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins/270101/goals.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "pin270101_cartoon",
         "ch": "pinterest",
-        "approved": true,
-        "time": "15:40",
+        "approved": false,
+        "time": "21:40",
         "board": "b3",
         "title": "Как сделать мультик с помощью ИИ на телефоне — анимация картинки для начинающих",
         "text": "Хочешь оживить картинку с помощью нейросети? Создай персонажа, загрузи его в видеогенератор и опиши одно движение. Например, зайчонок в бордовом шарфе нюхает мандарин. Сохрани пошаговую инструкцию для первого ИИ-мультика.",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins/270101/cartoon.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "pin270101_tracker",
         "ch": "pinterest",
-        "approved": true,
-        "time": "14:20",
+        "approved": false,
+        "time": "19:30",
         "board": "b3",
         "title": "Трекер привычек на неделю — шаблон на 7 дней для телефона и печати",
         "text": "Сохрани пустой трекер привычек на неделю в телефон или распечатай. Впиши одно небольшое действие, например читать по пять страниц перед сном. Закрашивай кружок в каждый день, когда получилось. Шаблон подойдёт для ежедневника и цифрового планера на январь.",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/pins/270101/tracker.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       }
     ]
   },
@@ -632,58 +640,70 @@
         "ch": "pinterest",
         "time": "09:20",
         "text": "Промпт для ИИ-анимации. Попробуй оживить фото на телефоне. «Волна медленно поднимает бумажный кораблик и опускает обратно. Флаг неподвижен».",
-        "approved": true,
+        "approved": false,
         "title": "Промпт для ИИ-анимации — бумажный кораблик",
         "board": "b3",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p05.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270103_threads1_v1",
         "ch": "threads",
         "time": "11:40",
         "text": "Фраза «сделай красиво» в промпте мне нравится своей честностью. Я и правда пока не знаю, чего хочу 😂 В такие моменты проще попросить три версии одной сцены — из бумаги, пластилина и шерсти.",
-        "approved": true
+        "approved": false,
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270103_pin2_v1",
         "ch": "pinterest",
         "time": "13:40",
         "text": "Окна мастера маникюра. Шаблон объявления для бьюти-мастера. «Завтра в 15:00 есть окно на маникюр без покрытия. Займёт час. Для записи напиши “15”».",
-        "approved": true,
+        "approved": false,
         "title": "Окна мастера маникюра — текст для сторис",
         "board": "b5",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p06.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270103_pin3_v1",
         "ch": "pinterest",
         "time": "17:20",
         "text": "Страница идей для электронного ежедневника 2027: выдели в разделе заметок место для задумок, ссылок и даты пересмотра.",
-        "approved": true,
+        "approved": false,
         "title": "Страница идей для электронного ежедневника 2027",
         "board": "b1",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p07.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270103_threads2_v1",
         "ch": "threads",
         "time": "20:10",
         "text": "Представьте, что у вас появился помощник ровно на одну задачу и навсегда. Что отдаёте? Я разрываюсь между «разбери загрузки» и «найди тот самый скрин».",
-        "approved": true
+        "approved": false,
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270103_pin4_v1",
         "ch": "pinterest",
         "time": "22:40",
         "text": "План работы в декрете. Подготовь три коротких дела на выбор. Проверить ссылку, назвать файл или выбрать обложку. Оставь монтаж для длинного окна.",
-        "approved": true,
+        "approved": false,
         "title": "План работы в декрете — задачи с телефона",
         "board": "b2",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p08.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       }
     ]
   },
@@ -729,65 +749,79 @@
         "ch": "pinterest",
         "time": "09:20",
         "text": "Зимний ИИ-мультик. Промпт для анимации игрушки. «Красная машинка едет слева направо и замирает у ёлки. Камера неподвижна».",
-        "approved": true,
+        "approved": false,
         "title": "Зимний ИИ-мультик — движение в кадре",
         "board": "b3",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p09.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270104_threads1_v1",
         "ch": "threads",
         "time": "11:40",
         "text": "У цифрового продукта есть очень строгий редактор. Это экран маленького телефона, на котором ты открываешь свой красивый PDF и видишь муравьёв.",
-        "approved": true
+        "approved": false,
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270104_pin2_v1",
         "ch": "pinterest",
         "time": "13:40",
         "text": "Планер на неделю 2027: впиши встречи в соответствующие дни, а короткие дела — в свободные поля. На изображении разворот второй недели из цифрового ежедневника.",
-        "approved": true,
+        "approved": false,
         "title": "Планер на неделю 2027 — оформление на планшете",
         "board": "b1",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p10.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270104_threads3_v1",
         "ch": "threads",
         "time": "15:30",
         "text": "В декабре я заработала 16 400 ₽. И если по моему блогу кажется, что я продала кучу планеров, то сейчас будет спойлер 😅\n\nБольшую часть денег мне принесла разработка на заказ. Например, для одной клиентки я сделала и финансовый планер, и бота, который выдаёт его после оплаты.\n\nЧто вам интереснее разобрать в цифрах — готовые продукты или заказы?",
-        "approved": true
+        "approved": false,
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270104_pin3_v1",
         "ch": "pinterest",
         "time": "17:20",
         "text": "Планер для блогера: в конструкторе цифрового планера можно выбрать страницы для контент-плана на месяц, идей, сценариев Reels и статистики. Собери свой набор страниц на сайте «Тёплый пиксель».",
-        "approved": true,
+        "approved": false,
         "title": "Планер для блога — контент-план и конструктор ежедневника",
         "board": "b1",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p11.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270104_threads2_v1",
         "ch": "threads",
         "time": "20:10",
         "text": "Какую страницу вы бы показали первой, если бы продавали ежедневник? Я бы открыла заполненный вторник. По нему сразу понятно, поместится ли туда моя жизнь.",
-        "approved": true
+        "approved": false,
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270104_pin4_v1",
         "ch": "pinterest",
         "time": "22:40",
         "text": "Подтверждение записи. «Жду тебя завтра в 12:00 по адресу [адрес], вход со двора. Если планы изменились, напиши сюда». Подставь свои данные.",
-        "approved": true,
+        "approved": false,
         "title": "Шаблон для мастера — подтверждение записи",
         "board": "b5",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p12.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       }
     ]
   },
@@ -843,65 +877,79 @@
         "ch": "pinterest",
         "time": "09:20",
         "text": "Раскадровка для мультика. Сначала покажи комнату, потом ключ на коврике, затем открытую дверь. Этот порядок помогает рассказать историю без озвучки.",
-        "approved": true,
+        "approved": false,
         "title": "Раскадровка для мультика с ИИ — три плана",
         "board": "b3",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p13.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270105_threads1_v1",
         "ch": "threads",
         "time": "11:40",
         "text": "Как уложить идею мультика в 3 кадра?\n\n1. Ёжик несёт домой яблоко.\n2. Яблоко застревает в дверях.\n3. Ёжик садится на пороге и начинает есть 😂\n\nВот и весь сценарий. Попробуйте поменять только героя и предмет.",
-        "approved": true
+        "approved": false,
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270105_pin2_v1",
         "ch": "pinterest",
         "time": "13:40",
         "text": "Постановка целей на 2027 год. Пример для цифрового продукта. «Я закончу, когда открою PDF на телефоне и пройду все ссылки». Запиши свой критерий рядом с задачей.",
-        "approved": true,
+        "approved": false,
         "title": "Постановка целей на 2027 год — критерий готовности",
         "board": "b2",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p14.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270105_threads3_v1",
         "ch": "threads",
         "time": "15:30",
         "text": "В первой сцене у зайца бордовый шарф. Во второй он уже в шапке. В третьей это вообще другой заяц 😂\n\nКто забрал мой гайд по ИИ-мультикам, покажите первый кадр, если уже пробовали. А если застряли, то на чём — придумать сюжет, сохранить героя или оживить картинку?",
-        "approved": true
+        "approved": false,
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270105_pin3_v1",
         "ch": "pinterest",
         "time": "17:20",
         "text": "Работа с телефона. Пока дома тихо, удобно исправить титры, разложить файлы и набросать описание. Озвучку вынеси в отдельную строку ежедневника.",
-        "approved": true,
+        "approved": false,
         "title": "Работа с телефона — список дел для планера",
         "board": "b1",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p15.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270105_threads2_v1",
         "ch": "threads",
         "time": "20:10",
         "text": "Кто работает с телефона, где вы храните фразы, которые постоянно приходится печатать? В заметках, в избранном или в чате с собой, где они тут же исчезают под списком продуктов?",
-        "approved": true
+        "approved": false,
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270105_pin4_v1",
         "ch": "pinterest",
         "time": "22:40",
         "text": "Автоматизация переписки. Раздели заготовки по темам «До визита», «Запись» и «После визита». Оставь в каждой место для имени и вопроса.",
-        "approved": true,
+        "approved": false,
         "title": "Автоматизация переписки — шаблоны для мастера",
         "board": "b5",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p16.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       }
     ]
   },
@@ -938,65 +986,79 @@
         "ch": "pinterest",
         "time": "09:20",
         "text": "Звуки для монтажа мультфильма. Запиши три бытовых звука по отдельности. Совмести начало каждого с действием на экране и послушай переходы в наушниках.",
-        "approved": true,
+        "approved": false,
         "title": "Звуки для монтажа мультфильма на телефоне",
         "board": "b3",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p21.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270107_threads1_v1",
         "ch": "threads",
         "time": "11:40",
         "text": "Семейный мультик можно начать с вопроса «а что делали игрушки, пока мы гуляли?». Мне уже жалко пылесос, которому в этой истории точно достанется роль злодея.",
-        "approved": true
+        "approved": false,
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270107_pin2_v1",
         "ch": "pinterest",
         "time": "13:40",
         "text": "Контент мастера маникюра. Сними одну работу с трёх ракурсов с разрешения клиента. Для карточки услуги выбери снимок, где лучше всего виден оттенок.",
-        "approved": true,
+        "approved": false,
         "title": "Контент мастера маникюра — идеи фото",
         "board": "b5",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p22.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270107_threads3_v1",
         "ch": "threads",
         "time": "15:30",
         "text": "Давайте соберём карту желаний из обычных фото в телефоне. Без вилл и частных самолётов 😅\n\nЯ бы добавила скрин уведомления о первой оплате. Хочу, чтобы в этом году чаще приходило такое, пока я гуляю с сыном.\n\nА какое фото из вашей галереи туда попало бы?",
-        "approved": true
+        "approved": false,
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270107_pin3_v1",
         "ch": "pinterest",
         "time": "17:20",
         "text": "Список покупок на неделю: добавь раздел «Меню и покупки» в свой цифровой планер. В конструкторе можно выбрать нужные страницы, стиль и цвет.",
-        "approved": true,
+        "approved": false,
         "title": "Список покупок на неделю — конструктор цифрового планера",
         "board": "b1",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p23.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270107_threads2_v1",
         "ch": "threads",
         "time": "20:10",
         "text": "Попросила бы нейросеть сделать мне новогоднее фото с идеально убранной квартирой.\n\nХотя нет. Близкие сразу поймут, что это ИИ 😂",
-        "approved": true
+        "approved": false,
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270107_pin4_v1",
         "ch": "pinterest",
         "time": "22:40",
         "text": "Электронный планер для телефона: выбери стиль, цвет, имя, даты и страницы. Пиши и сохраняй записи в браузере, меняй шрифт и добавляй наклейки. В покупку также входят PDF для iPad, ноутбука, печати А4 и телефона. На изображении два кадра записи реальной браузерной версии.",
-        "approved": true,
+        "approved": false,
         "title": "Электронный планер для телефона — конструктор планера 2027",
         "board": "b1",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p24.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       }
     ]
   },
@@ -1110,65 +1172,79 @@
         "ch": "pinterest",
         "time": "09:20",
         "text": "Промпт для мультика на телефоне. Запрос для оживления картинки. «Маленький ёжик толкает вишню. Она катится вправо, на снегу остаётся бороздка. Крупный план».",
-        "approved": true,
+        "approved": false,
         "title": "Промпт для мультика на телефоне — войлочный ёжик",
         "board": "b3",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p17.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270106_threads1_v1",
         "ch": "threads",
         "time": "11:40",
         "text": "Мой любимый жанр рабочих заметок в декрете — послание себе из прошлого. «Открой третий вариант. Второй даже не смотри». Спасибо, добрый человек.",
-        "approved": true
+        "approved": false,
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270106_pin2_v1",
         "ch": "pinterest",
         "time": "13:40",
         "text": "Трекер привычек на январь 2027: выбери три привычки, отмечай их ежедневно и продолжай даже после пропущенного дня. На фото настоящая страница трекера из планера.",
-        "approved": true,
+        "approved": false,
         "title": "Трекер привычек на январь 2027 — цифровой планер",
         "board": "b1",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p18.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270106_threads3_v1",
         "ch": "threads",
         "time": "15:30",
         "text": "Я уже доверила ChatGPT печенье. Печенье сгорело 😂\n\nТеперь представила, что он составляет мне рабочий день в декрете.\n\n«С 14 до 16, пока ребёнок спит…»\n\nА с ребёнком ты это согласовал?",
-        "approved": true
+        "approved": false,
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270106_pin3_v1",
         "ch": "pinterest",
         "time": "17:20",
         "text": "Ежедневник для мамы. Запиши название файла, готовый шаг и следующее действие. Пример для монтажа — «Ролик 02, титры готовы, подобрать звук».",
-        "approved": true,
+        "approved": false,
         "title": "Ежедневник для мамы — как вернуться к работе",
         "board": "b1",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p19.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270106_threads2_v1",
         "ch": "threads",
         "time": "20:10",
         "text": "У меня к тем, кто красиво оформляет телефон, один вопрос. Вы через неделю помните, какая из шести бежевых иконок открывает банк? 😂",
-        "approved": true
+        "approved": false,
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270106_pin4_v1",
         "ch": "pinterest",
         "time": "22:40",
         "text": "Планер для мамы: в конструкторе выбери раздел «Время для мамы» и отметь моменты на неделе, которые можешь оставить себе. На изображении реальное превью страницы.",
-        "approved": true,
+        "approved": false,
         "title": "Планер для мамы — личное время в декрете",
         "board": "b2",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p20.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       }
     ]
   },
@@ -1205,65 +1281,79 @@
         "ch": "pinterest",
         "time": "09:20",
         "text": "Как снять Reels без лица: открой настоящий разворот цифрового планера, покажи одно действие и приблизь деталь. Для записи экрана используй демонстрационные данные.",
-        "approved": true,
+        "approved": false,
         "title": "Как снять Reels без лица — цифровой продукт",
         "board": "b3",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p25.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270108_threads1_v1",
         "ch": "threads",
         "time": "11:40",
         "text": "Мастера, представьте, что сегодня вам больше не придётся отвечать на один вопрос в личке. Какой убираем?\n\n«Сколько стоит?», «А на завтра есть окошко?» или «А где вы находитесь?»\n\nСобираю идеи, что первым делом вынести в бота.",
-        "approved": true
+        "approved": false,
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270108_pin2_v1",
         "ch": "pinterest",
         "time": "13:40",
         "text": "Планирование по энергии. Для спокойного дня оставь сортировку фото, для обычного — подпись, для самого бодрого — сценарий. Выбирай по состоянию.",
-        "approved": true,
+        "approved": false,
         "title": "Планирование по энергии — дела на неделю",
         "board": "b2",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p26.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270108_threads3_v1",
         "ch": "threads",
         "time": "15:30",
         "text": "В моём магазине можно купить планер, пока я сплю. Но когда я сама тестировала оплату, я сидела и ждала сразу две вещи 😂\n\nПридёт ли мне уведомление о покупке и получу ли я как покупатель свой файл.\n\nА вы после оплаты цифрового продукта где первым делом ищете файл — на странице оплаты, в почте или в боте?",
-        "approved": true
+        "approved": false,
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270108_pin3_v1",
         "ch": "pinterest",
         "time": "17:20",
         "text": "Итоги недели в планере. Что хочется повторить? У чего появился новый срок? Что потеряло смысл? Сделай три пометки на полях еженедельника.",
-        "approved": true,
+        "approved": false,
         "title": "Итоги недели в планере 2027 — три вопроса",
         "board": "b1",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p27.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270108_threads2_v1",
         "ch": "threads",
         "time": "20:10",
         "text": "Пятничный вопрос тем, кто делает что-то своё. Какую мелочь вы доделали на этой неделе, за которую никто не догадается похвалить? Исправленные ссылки тоже считаются 🤍",
-        "approved": true
+        "approved": false,
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270108_pin4_v1",
         "ch": "pinterest",
         "time": "22:40",
         "text": "Планер для мастера: в конструкторе добавь страницы «Клиенты и заказы», чтобы вести записи, карточки клиентов, цены и доход. На изображении реальное превью страницы «Заказы и записи».",
-        "approved": true,
+        "approved": false,
         "title": "Планер для мастера — журнал записи клиентов и заказов",
         "board": "b5",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p28.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       }
     ]
   },
@@ -1352,58 +1442,70 @@
         "ch": "pinterest",
         "time": "09:20",
         "text": "ИИ-мультик на телефоне. Заяц находит мандарин, пробует поднять и катит до двери. Для первой анимации оставь камеру на месте.",
-        "approved": true,
+        "approved": false,
         "title": "ИИ-мультик на телефоне — сюжет на три кадра",
         "board": "b3",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p01.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270102_threads1_v1",
         "ch": "threads",
         "time": "11:40",
         "text": "Бесплатный гайд по ИИ-мультикам забрали, а теперь давайте придумаем первую серию вместе 🍊\n\nЗаяц нашёл мандарин размером с себя. Поднять не может, бросить жалко. Как ему дотащить его домой?\n\nЯ за санки. В 12:30 по Москве покажу в телеграме свой финал и дам промпт для первого кадра.",
-        "approved": true
+        "approved": false,
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270102_pin2_v1",
         "ch": "pinterest",
         "time": "13:40",
         "text": "Цифровой планер 2027: запиши важные даты в календарь, а дела месяца — в отдельные поля. На изображении реальный январский разворот.",
-        "approved": true,
+        "approved": false,
         "title": "Цифровой планер 2027 — как оформить январь",
         "board": "b1",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p02.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270102_pin3_v1",
         "ch": "pinterest",
         "time": "17:20",
         "text": "Цели на 2027 год: выбери три главные, распредели по сферам жизни и запиши первый конкретный шаг. На фото страница целей из цифрового планера 2027.",
-        "approved": true,
+        "approved": false,
         "title": "Цели на 2027 год — три главные цели в цифровом планере",
         "board": "b2",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p03.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270102_threads2_v1",
         "ch": "threads",
         "time": "20:10",
         "text": "Очень люблю задачи, которые можно закончить с телефона одной рукой. А потом встречается «просто перетащи этот слой на два миллиметра». Ну всё, зовите вторую руку.",
-        "approved": true
+        "approved": false,
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       },
       {
         "id": "ks270102_pin4_v1",
         "ch": "pinterest",
         "time": "22:40",
         "text": "Блог в декрете. Выбери одно короткое действие с понятным концом. За четверть часа можно набросать три начала поста и обвести самое живое.",
-        "approved": true,
+        "approved": false,
         "title": "Как начать блог в декрете — маленькая цель",
         "board": "b2",
         "img": "https://raw.githubusercontent.com/melnikksm/df-media/main/personal/270102_v6/pins/p04.jpg",
-        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest"
+        "url": "https://tpsite-melnikksm08.msk1.amvera.tech/go/pinterest",
+        "content_approved": true,
+        "buffer_sync_hold": "direct_scheduling_in_progress"
       }
     ]
   }
